@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this preprint, code, or proof archive, please cite it as below."
+type: article
+title: "Calibrate Once, Don't Adapt: A Preregistered Confirmatory Obstruction for Adaptive Reserve Policies in Exact Incremental Top-k Maintenance"
+version: "2.2.0"
+date-released: "2026-12-18"
+license: CC-BY-4.0
+repository-code: "https://github.com/Keven-Crick/calibrate-once-dont-adapt-dynamic-topk"
+authors:
+  - family-names: "Crick"
+    given-names: "Keven"
+    orcid: "https://orcid.org/0009-0005-1705-5205"
+    email: "kevencrick@icloud.com"
+abstract: "Exact incremental top-k maintenance over mutable banks preserves a resident reserve of r extra candidates above a certified score boundary so deletions are absorbed without full-bank rebuilds. We test whether causal online controllers adapting r to bursty churn beat a calibrated static reserve via an internally preregistered, outcome-blind confirmatory study spanning cold-start and warm-start regimes (180/180 negative confirmatory comparisons across 12/12 regime evaluations and 3,048,448 exactness checks), paired with a four-term exact cost decomposition, pure-core Lean 4.37.0 accounting identities, and hermetically separated exploratory regime-shift analysis."
+keywords:
+  - "incremental top-k"
+  - "adaptive control"
+  - "exact retrieval"
+  - "preregistered study"
+  - "negative result"
+  - "ski-rental"
+  - "economic order quantity"
+  - "Lean 4"
