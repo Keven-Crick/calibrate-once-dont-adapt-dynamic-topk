@@ -1,5 +1,7 @@
 # Calibrate Once, Don't Adapt: A Preregistered Confirmatory Obstruction for Adaptive Reserve Policies in Exact Incremental Top-k Maintenance (v2.2)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25370355.svg)](https://doi.org/10.5281/zenodo.25370355) · **Zenodo (PDF + archive):** [10.5281/zenodo.25370355](https://zenodo.org/records/25370355) (Concept DOI: [10.5281/zenodo.25369565](https://doi.org/10.5281/zenodo.25369565)) · **Writeup:** [kevencrick.com/p/calibrate-once-dont-adapt-dynamic-topk/](https://kevencrick.com/p/calibrate-once-dont-adapt-dynamic-topk/)
+
 **Author:** Keven Crick  
 **Status:** Preprint --- December 2026
 

@@ -4,6 +4,7 @@ type: article
 title: "Calibrate Once, Don't Adapt: A Preregistered Confirmatory Obstruction for Adaptive Reserve Policies in Exact Incremental Top-k Maintenance"
 version: "2.2.0"
 date-released: "2026-12-18"
+doi: "10.5281/zenodo.25370355"
 license: CC-BY-4.0
 repository-code: "https://github.com/Keven-Crick/calibrate-once-dont-adapt-dynamic-topk"
 authors:
