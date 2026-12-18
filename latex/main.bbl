@@ -1,0 +1,108 @@
+\begin{thebibliography}{14}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Babcock and Olston(2003)]{babcock2003topk}
+B.~Babcock and C.~Olston.
+\newblock Distributed top-$k$ monitoring.
+\newblock In \emph{Proceedings of the 2003 ACM SIGMOD International Conference
+  on Management of Data}, pages 28--39. ACM, 2003.
+\newblock \doi{10.1145/872757.872764}.
+
+\bibitem[Berger(1982)]{berger1982iut}
+R.~L. Berger.
+\newblock Multiparameter hypothesis testing and acceptance sampling.
+\newblock \emph{Technometrics}, 24\penalty0 (4):\penalty0 295--300, 1982.
+\newblock \doi{10.1080/00401706.1982.10487790}.
+
+\bibitem[de~Moura and Ullrich(2021)]{moura2021lean4}
+L.~de~Moura and S.~Ullrich.
+\newblock The {Lean} 4 theorem prover and programming language.
+\newblock In \emph{Automated Deduction -- CADE 28}, pages 625--635. Springer,
+  2021.
+\newblock \doi{10.1007/978-3-030-79876-5_37}.
+
+\bibitem[Fagin et~al.(2003)Fagin, Lotem, and Naor]{fagin2003ta}
+R.~Fagin, A.~Lotem, and M.~Naor.
+\newblock Optimal aggregation algorithms for middleware.
+\newblock \emph{Journal of Computer and System Sciences}, 66\penalty0
+  (4):\penalty0 614--656, 2003.
+\newblock \doi{10.1016/S0022-0000(03)00026-6}.
+
+\bibitem[Hall(1988)]{hall1988bootstrap}
+P.~Hall.
+\newblock Theoretical comparison of bootstrap confidence intervals.
+\newblock \emph{The Annals of Statistics}, 16\penalty0 (3):\penalty0 927--953,
+  1988.
+\newblock \doi{10.1214/aos/1176350933}.
+
+\bibitem[Harris(1990)]{harris1990eoq}
+F.~W. Harris.
+\newblock How many parts to make at once.
+\newblock \emph{Operations Research}, 38\penalty0 (6):\penalty0 947--950, 1990.
+\newblock \doi{10.1287/opre.38.6.947}.
+\newblock Reprinted from \textit{Factory, The Magazine of Management},
+  10(2):135--136, 152 (1913).
+
+\bibitem[Holm(1979)]{holm1979stepdown}
+S.~Holm.
+\newblock A simple sequentially rejective multiple test procedure.
+\newblock \emph{Scandinavian Journal of Statistics}, 6\penalty0 (2):\penalty0
+  65--70, 1979.
+
+\bibitem[Ilyas et~al.(2008)Ilyas, Beskales, and Soliman]{ilyas2008topk}
+I.~F. Ilyas, G.~Beskales, and M.~A. Soliman.
+\newblock A survey of top-$k$ query processing techniques in relational
+  database systems.
+\newblock \emph{ACM Computing Surveys}, 40\penalty0 (4):\penalty0 1--58, 2008.
+\newblock \doi{10.1145/1391729.1391730}.
+
+\bibitem[Karlin et~al.(1988)Karlin, Manasse, Rudolph, and
+  Sleator]{karlin1988snoopy}
+A.~R. Karlin, M.~S. Manasse, L.~Rudolph, and D.~D. Sleator.
+\newblock Competitive snoopy caching.
+\newblock \emph{Algorithmica}, 3\penalty0 (1--4):\penalty0 79--119, 1988.
+\newblock \doi{10.1007/BF01762111}.
+
+\bibitem[Karlin et~al.(1994)Karlin, Manasse, McGeoch, and
+  Owicki]{karlin1994nonuniform}
+A.~R. Karlin, M.~S. Manasse, L.~A. McGeoch, and S.~Owicki.
+\newblock Competitive randomized algorithms for nonuniform problems.
+\newblock \emph{Algorithmica}, 11\penalty0 (6):\penalty0 542--571, 1994.
+\newblock \doi{10.1007/BF01189993}.
+
+\bibitem[Mouratidis et~al.(2006)Mouratidis, Bakiras, and
+  Papadias]{mouratidis2006topk}
+K.~Mouratidis, S.~Bakiras, and D.~Papadias.
+\newblock Continuous monitoring of top-$k$ queries over sliding windows.
+\newblock In \emph{Proceedings of the 2006 ACM SIGMOD International Conference
+  on Management of Data}, pages 635--646. ACM, 2006.
+\newblock \doi{10.1145/1142473.1142544}.
+
+\bibitem[Nosek et~al.(2018)Nosek, Ebersole, DeHaven, and
+  Mellor]{nosek2018preregistration}
+B.~A. Nosek, C.~R. Ebersole, A.~C. DeHaven, and D.~T. Mellor.
+\newblock The preregistration revolution.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 115\penalty0
+  (11):\penalty0 2600--2606, 2018.
+\newblock \doi{10.1073/pnas.1708274114}.
+
+\bibitem[Phipson and Smyth(2010)]{phipson2010perm}
+B.~Phipson and G.~K. Smyth.
+\newblock Permutation $p$-values should never be zero: Calculating exact
+  $p$-values when permutations are randomly drawn.
+\newblock \emph{Statistical Applications in Genetics and Molecular Biology},
+  9\penalty0 (1), 2010.
+\newblock \doi{10.2202/1544-6115.1585}.
+
+\bibitem[Yi et~al.(2003)Yi, Yu, Yang, Xia, and Chen]{yi2003topk}
+K.~Yi, H.~Yu, J.~Yang, G.~Xia, and Y.~Chen.
+\newblock Efficient maintenance of materialized top-$k$ views.
+\newblock In \emph{Proceedings of the 19th International Conference on Data
+  Engineering (ICDE)}, pages 189--200. IEEE, 2003.
+\newblock \doi{10.1109/ICDE.2003.1260792}.
+
+\end{thebibliography}

@@ -1,0 +1,27 @@
+{
+  "axioms": {
+    "AdaptiveReserveBound.breakeven_iff": "propext, Classical.choice, Quot.sound",
+    "AdaptiveReserveBound.cost_gap_decomposition": "propext, Classical.choice, Quot.sound",
+    "AdaptiveReserveBound.isqrt_radicand_nonneg": "propext, Classical.choice, Quot.sound",
+    "AdaptiveReserveBound.lambda_guard_rat_pos_iff": "propext, Classical.choice, Quot.sound",
+    "AdaptiveReserveBound.obstruction_from_nonneg_core_deficit": "propext, Classical.choice, Quot.sound",
+    "AdaptiveReserveBound.obstruction_when_regret_le_penalty": "propext, Classical.choice, Quot.sound",
+    "AdaptiveReserveBound.two_phase_beats_both_static": "propext, Classical.choice, Quot.sound",
+    "AdaptiveReserveBound.two_phase_linear_scaling": "propext, Classical.choice, Quot.sound"
+  },
+  "complete": true,
+  "end_utc": "2026-12-16T11:48:59.231008+00:00",
+  "exit_code": 0,
+  "file": "AdaptiveReserveBound.lean",
+  "file_sha256": "accdb14a3c72e600ce4c61aae212b3ee3f57e7b8d8081e551b485d835aa62adc",
+  "forbidden_tokens_in_code": [],
+  "nonstandard_axioms": [],
+  "seconds": 0.33,
+  "toolchain": {
+    "url": "https://github.com/leanprover/lean4/releases/download/v4.37.0/lean-4.37.0-linux.zip",
+    "version": "Lean (version 4.37.0, x86_64-unknown-linux-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)",
+    "zip_bytes": 1017495917,
+    "zip_sha256": "aba0baaef9b6d0bbf98a512ffc3c00eb0902a1c2ed51abf150a684b6d057f06f"
+  },
+  "verdict": "PASS"
+}

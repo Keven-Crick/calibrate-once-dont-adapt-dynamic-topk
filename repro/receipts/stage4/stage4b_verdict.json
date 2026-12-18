@@ -1,0 +1,3069 @@
+{
+  "global_primary_audit_report_only": {
+    "holm_rejected": [],
+    "m": 24,
+    "p": {
+      "R1|A3W|mu=0": 1.0,
+      "R1|A3W|mu=25": 0.9989001099890011,
+      "R1|A3W|mu=5": 1.0,
+      "R1|A4W|mu=0": 0.9999999998100116,
+      "R1|A4W|mu=25": 1.0,
+      "R1|A4W|mu=5": 1.0,
+      "R2|A3W|mu=0": 1.0,
+      "R2|A3W|mu=25": 1.0,
+      "R2|A3W|mu=5": 1.0,
+      "R2|A4W|mu=0": 1.0,
+      "R2|A4W|mu=25": 1.0,
+      "R2|A4W|mu=5": 1.0,
+      "R3|A3W|mu=0": 1.0,
+      "R3|A3W|mu=25": 1.0,
+      "R3|A3W|mu=5": 1.0,
+      "R3|A4W|mu=0": 1.0,
+      "R3|A4W|mu=25": 1.0,
+      "R3|A4W|mu=5": 1.0,
+      "R4|A3W|mu=0": 1.0,
+      "R4|A3W|mu=25": 0.999999990192781,
+      "R4|A3W|mu=5": 1.0,
+      "R4|A4W|mu=0": 1.0,
+      "R4|A4W|mu=25": 0.9999994036710478,
+      "R4|A4W|mu=5": 1.0
+    }
+  },
+  "jobs": [
+    {
+      "block": [
+        "R1",
+        1,
+        3
+      ],
+      "job": "s4b_R1_s01_03.json",
+      "regime": "R1",
+      "result_sha256": "1d03f81004e44c505a14443cb7c113759ff6ef742f1a0ed36d1807e6db358367",
+      "seed_log_sha256": {
+        "20278101": "f89d7a01eabd39b2c74608e1db1f617ccc829b89b819745296bbcc108f169748",
+        "20278102": "f1c91e58e5f0b705f4a8798fe78f68d57489af646189eba4a7c5ea4c89ffc677",
+        "20278103": "1f81e6640392e1e6d90480a0bf1bee3d4a11c589fe6dd73d803c05bab404224c"
+      }
+    },
+    {
+      "block": [
+        "R1",
+        4,
+        6
+      ],
+      "job": "s4b_R1_s04_06.json",
+      "regime": "R1",
+      "result_sha256": "7cd4a0e05356f6a8a94d1c8bbf619d0806c120a11ff68503b0c30ec664106719",
+      "seed_log_sha256": {
+        "20278104": "e4f571cccb3c50e1e375615020395a3ef285090e02d68e0c36ece18cce02fb58",
+        "20278105": "fd01fdd3055f8f96cf8e31ac80208413904dc5284f35676d3406c06457056a3a",
+        "20278106": "593fc6c2e89f3092cbdf9b428271dbca23154dcc95838443a810a4a505be6d55"
+      }
+    },
+    {
+      "block": [
+        "R1",
+        7,
+        9
+      ],
+      "job": "s4b_R1_s07_09.json",
+      "regime": "R1",
+      "result_sha256": "1068176caed8023ffeff106e61657ab905ddbf2dc3af3627df4ab2ba0f3c5ef1",
+      "seed_log_sha256": {
+        "20278107": "dcb8aaf8ba72e0db007cb03883e39b68be0cc5b3f66d417c24c028e9fe85f75f",
+        "20278108": "27a0cbf754517d1e2cb098890bc35a78a82aded7c4c173d220b463671517674d",
+        "20278109": "7722b58276a218b1dd956bffb615af7d585b85bb2204f591db434800fd903406"
+      }
+    },
+    {
+      "block": [
+        "R1",
+        10,
+        12
+      ],
+      "job": "s4b_R1_s10_12.json",
+      "regime": "R1",
+      "result_sha256": "7f2db9978b78a295210c26e7bc4cb429f7d8ea3c99e2314b770364452ef9b460",
+      "seed_log_sha256": {
+        "20278110": "e6cea6d7952707f506f44ea7b5acd169af344460531344623780e03335ec4a83",
+        "20278111": "f8b69cc9968d8f0e93f6a31336b42a52f563e4c5c1b651216eca33b9c3e02040",
+        "20278112": "2a808e2c058c67af152f1a3336f0422f00cde378d58d1e9e3c36e327852a4ffd"
+      }
+    },
+    {
+      "block": [
+        "R1",
+        13,
+        14
+      ],
+      "job": "s4b_R1_s13_14.json",
+      "regime": "R1",
+      "result_sha256": "841ec8cd621ec9b99d1f2898f73c716129b39c4c0e7a7dfd3002f67fbfeb282e",
+      "seed_log_sha256": {
+        "20278113": "5e929db270905355b62740859d2d49ac1aa1600d065901c3023286f504704a0c",
+        "20278114": "d0770c960c9b89ea50c41cd0ea049801da3a5c49aaba82cc4af2a6f92f4a626b"
+      }
+    },
+    {
+      "block": [
+        "R1",
+        15,
+        16
+      ],
+      "job": "s4b_R1_s15_16.json",
+      "regime": "R1",
+      "result_sha256": "39b6c98c14fcc1a9103b14d7814a9b8a2dc21b12e6ff7a4d71e953302f9d0f68",
+      "seed_log_sha256": {
+        "20278115": "ad1b22f84155bd550a325ef94adc10e6dfbf8ff78283483047108abbe728758b",
+        "20278116": "b82c17bb567fc38323f2fe937846a1822117e0a3c06ab6c2630f4d4a09707bcc"
+      }
+    },
+    {
+      "block": [
+        "R2",
+        1,
+        3
+      ],
+      "job": "s4b_R2_s01_03.json",
+      "regime": "R2",
+      "result_sha256": "267feb172d2565b43cff8b36518c57eb1b30696effbb752c4c99e729d4455543",
+      "seed_log_sha256": {
+        "20278201": "c444b26728e3a8b0a9a7921be4ef536f9fb5dd32a8fcf8ecde8800b781a55a2d",
+        "20278202": "70d263d8fe45b42664c0f0616b03999dbee0cea22a34d8fe55a8061f51f80ba2",
+        "20278203": "9701d520c832ead9cd194a072b1d5b53afb214d7dece2416fd854142ef4ec800"
+      }
+    },
+    {
+      "block": [
+        "R2",
+        4,
+        6
+      ],
+      "job": "s4b_R2_s04_06.json",
+      "regime": "R2",
+      "result_sha256": "5f28e022135ade1fd9c8917118516eb9dfa03f7d8a127373fec161a537ea9ca1",
+      "seed_log_sha256": {
+        "20278204": "67cd423b175c9953126d41615412e2440254d993aa868d445b4455b90b20864a",
+        "20278205": "866c8984a9ffc888005899c938d71caaea3224706e1b84e209e439f6e539c691",
+        "20278206": "24263cf245b7cb7ac13b455bf6f0b4f2c8b4a25a6f4c85c4eff231d1af417a09"
+      }
+    },
+    {
+      "block": [
+        "R2",
+        7,
+        9
+      ],
+      "job": "s4b_R2_s07_09.json",
+      "regime": "R2",
+      "result_sha256": "556f1fa2cbfe38060b98d072f7f7190d73df0f5a29a496fefbadea33a5c3c3eb",
+      "seed_log_sha256": {
+        "20278207": "779e91e5ded747799e5450828e5b6a499ab31542062463068859fc0692e4615f",
+        "20278208": "9947c481be427bf01019b590b9d0f265ca1955df61bec8ce1939aad67a5a3d1a",
+        "20278209": "03f39d10a171c6c56886d57363e25357fec500e2dd5caa1ff9fc5ee07e56a90e"
+      }
+    },
+    {
+      "block": [
+        "R2",
+        10,
+        12
+      ],
+      "job": "s4b_R2_s10_12.json",
+      "regime": "R2",
+      "result_sha256": "22f8c6f11cd843d6675827fc114bb27496b7c277d75d082511787642b24c6a4c",
+      "seed_log_sha256": {
+        "20278210": "8c67ad871c6b7105bae1c4538c1b1badea66f9bf05785c8d3d1a7dd1837c1734",
+        "20278211": "a60d4cb7db715ad31a264d5049d9a064639940af5798aec9170ac48d0b3ff642",
+        "20278212": "37a1cf2d394ae3d5a5a14a38db5f74f57c9120bc85025800d56f21edaec632ee"
+      }
+    },
+    {
+      "block": [
+        "R2",
+        13,
+        13
+      ],
+      "job": "s4b_R2_s13_13.json",
+      "regime": "R2",
+      "result_sha256": "7a535a965f5a75f9ac9b9d5de19218baec34bbd3d419579ffa8cfbfde4195b10",
+      "seed_log_sha256": {
+        "20278213": "97df98a12145bffdd6e5f4829ccd6eeb5ac1fa13584750751e5ff4ba60adcf51"
+      }
+    },
+    {
+      "block": [
+        "R2",
+        14,
+        14
+      ],
+      "job": "s4b_R2_s14_14.json",
+      "regime": "R2",
+      "result_sha256": "531fc0d4eabb86d635f2e7c51d98110dbe305e23c864bfb563cdcc96bd629df4",
+      "seed_log_sha256": {
+        "20278214": "e43bc9ebc40641465ebe0d22d6997bdeacf425617919bb3839937cf12e84956c"
+      }
+    },
+    {
+      "block": [
+        "R2",
+        15,
+        16
+      ],
+      "job": "s4b_R2_s15_16.json",
+      "regime": "R2",
+      "result_sha256": "216ed2d7d24833e267a2229acb54208f0c3530d400b08107a3e89d813e204160",
+      "seed_log_sha256": {
+        "20278215": "6d2b7da652e8f7d499425fb81060925117ff0eb3b7788759b328648098b0492f",
+        "20278216": "a6c076b348284e58162c164d12defd0116dccba107a6442ddad479597a8a59b0"
+      }
+    },
+    {
+      "block": [
+        "R3",
+        1,
+        3
+      ],
+      "job": "s4b_R3_s01_03.json",
+      "regime": "R3",
+      "result_sha256": "73af946c9117cf1ab04a79bb40ccca83942516839a7eaf99c55cd821f6d91e51",
+      "seed_log_sha256": {
+        "20278301": "7b4e73203c61168022f0b151ab3cbbbe07109e43b418a3035478bd69fc74b26b",
+        "20278302": "13ec81e7d0183192e75439b6d0e513dccc880d17415bdba16e2f7c7a7f7ce7ca",
+        "20278303": "a6edb5216f41973da465d8bf5c5e86105eb2d0e79ec5cb17d0d95e506d420f3d"
+      }
+    },
+    {
+      "block": [
+        "R3",
+        4,
+        6
+      ],
+      "job": "s4b_R3_s04_06.json",
+      "regime": "R3",
+      "result_sha256": "b11b7fa9e540d14608bcf8e6d41efd0e9122ac5faa05681eff3a462a9a47ecba",
+      "seed_log_sha256": {
+        "20278304": "425abd3768d0c794755404d5a877028daaf33a05ab8218144814f0586799dcff",
+        "20278305": "d7f433095aa1e68ded341b6b3350bb3bad850797b2791a0ba43115cc0a6a4dfe",
+        "20278306": "5292e506c779a34f858a1fc7befa0b73aa1887026083c75acd3b110756287878"
+      }
+    },
+    {
+      "block": [
+        "R3",
+        7,
+        9
+      ],
+      "job": "s4b_R3_s07_09.json",
+      "regime": "R3",
+      "result_sha256": "d1f585f6351bb28d89fb5f4c60172585f7f94fba35c2ab215c2c23afe01dacd2",
+      "seed_log_sha256": {
+        "20278307": "6d090300ac849305a03f2d79c41abc6526c536b6a9caaa2b32b698802ef8fe0c",
+        "20278308": "8af98fb17fe2fdcb50ef2d99b1f28774b7c181bfc6b81bc7d3f21b5ea3c2863f",
+        "20278309": "6003e28e4685f7c18b2f9cd8e981607d8b75cb9aa24fb69bf5d329ba72b589cb"
+      }
+    },
+    {
+      "block": [
+        "R3",
+        10,
+        12
+      ],
+      "job": "s4b_R3_s10_12.json",
+      "regime": "R3",
+      "result_sha256": "7c04bc3cb6c6a2b2ffbbaf80ffcbdb3465beaa359608e0921729e3e91efc2bde",
+      "seed_log_sha256": {
+        "20278310": "957eae06b19b62291d866930268ee3cddfb607ccdc08e414d82e137d4476ab0b",
+        "20278311": "370d549ecfa382a229e0f09f19d67c4b353cccc618a5d599c27a7eeaf8270e79",
+        "20278312": "2583cdb8325436d5e59dc6270e5af3ad6e20f62efd3685d315637d6dfd528d5b"
+      }
+    },
+    {
+      "block": [
+        "R3",
+        13,
+        14
+      ],
+      "job": "s4b_R3_s13_14.json",
+      "regime": "R3",
+      "result_sha256": "84bb6fc61355883c1de0d7f50a52abebdc241572e73b02ee29fa9b9144e1484a",
+      "seed_log_sha256": {
+        "20278313": "d69b17fbb8c82f55ed4b8166e0a95c218bb4d56a9da917693196e7d8a12cab27",
+        "20278314": "da8bc6400aecca69c38a9a332362e2eda1072321e0b626c9034a0d91c3f2a418"
+      }
+    },
+    {
+      "block": [
+        "R3",
+        15,
+        16
+      ],
+      "job": "s4b_R3_s15_16.json",
+      "regime": "R3",
+      "result_sha256": "6a1b9668baa202a7ff986af570a74924fbdd3ea34d6163bfb9ca66a5c86d56c9",
+      "seed_log_sha256": {
+        "20278315": "c011c709233dedcb62ac3a5b4de87aa908a0ee5f6a7346892b24ab38616bfc2b",
+        "20278316": "e6b03cb9d8182250e2f9b1d8a5c01ba6bd59ae72b13051bbbf9f8c25a35f38de"
+      }
+    },
+    {
+      "block": [
+        "R4",
+        1,
+        3
+      ],
+      "job": "s4b_R4_s01_03.json",
+      "regime": "R4",
+      "result_sha256": "2e9fe5f5236638f5ffc81c56577998113db63cb94a0565873ff0bbce05cf69c6",
+      "seed_log_sha256": {
+        "20278401": "dcd0493f4355450e41acd51957e42bbf1e635b932b112ae0aa518bc1192a3125",
+        "20278402": "74311c4c69d864a0eb23fc92769ecaf752135abf809dc7d70c46289c2ca80e02",
+        "20278403": "4a829b51ba434c03cb9128976dfe14ad6fb1dfa2f4f50dfbf2e3bcffbb70bb57"
+      }
+    },
+    {
+      "block": [
+        "R4",
+        4,
+        6
+      ],
+      "job": "s4b_R4_s04_06.json",
+      "regime": "R4",
+      "result_sha256": "d89a37ebeb510665589fc9b323e3613a99b5179d23dededf823197b3c0fdbbcb",
+      "seed_log_sha256": {
+        "20278404": "aff2e1d07fd9077d5328abdb630fa093d7c3804dbbdf3b432159c77fb0b83325",
+        "20278405": "1554900e90ef9a218691a8f05b11384ae3b635d95bc594dbe1bd24c51c3e736a",
+        "20278406": "13d617fa8e5b9a1cc9e226a657a1942deae3f764ef2b28d0e7b28ad38a8c1d3a"
+      }
+    },
+    {
+      "block": [
+        "R4",
+        7,
+        7
+      ],
+      "job": "s4b_R4_s07_07.json",
+      "regime": "R4",
+      "result_sha256": "78cf049b7f78f78d0641f528efd0cf5ce65678f099247929f3a22d7f72735c85",
+      "seed_log_sha256": {
+        "20278407": "73988ae24f45bf3b358eba89e4a60cc93f34a2c3419fa91581c0442e27069917"
+      }
+    },
+    {
+      "block": [
+        "R4",
+        8,
+        8
+      ],
+      "job": "s4b_R4_s08_08.json",
+      "regime": "R4",
+      "result_sha256": "a718501f02be1513accfdaa08ed2cdba1250c8e9e89be37e40fc36eb566038d2",
+      "seed_log_sha256": {
+        "20278408": "68876f7774849e67a2bc9ed82f2efaa2e4a6a949a6622ce40212fd92b7403486"
+      }
+    },
+    {
+      "block": [
+        "R4",
+        9,
+        9
+      ],
+      "job": "s4b_R4_s09_09.json",
+      "regime": "R4",
+      "result_sha256": "2b703a293c7e48e52ef871d5fadc84c3865bd3d7ba4b455abf8939affba3d983",
+      "seed_log_sha256": {
+        "20278409": "376c90d18ad9f1becc11318633653aee8472fc756918c00f0e68b24ed7453e99"
+      }
+    },
+    {
+      "block": [
+        "R4",
+        10,
+        12
+      ],
+      "job": "s4b_R4_s10_12.json",
+      "regime": "R4",
+      "result_sha256": "53dcefc87419e187c3d13990ad436e2a3fb5437f3adbf451404c32927a487301",
+      "seed_log_sha256": {
+        "20278410": "669782e804f704d6e2dc81d82d854eff6fdd810565a768048faed28a2b445296",
+        "20278411": "2618a969a5f60e8e46fd8de0cd8eef4f5e81f23048c9052fb77a5b521369c198",
+        "20278412": "fe7b018c67d632bd6fa11a1682e301869b72cdc0b606889613997ece3aea738d"
+      }
+    },
+    {
+      "block": [
+        "R4",
+        13,
+        14
+      ],
+      "job": "s4b_R4_s13_14.json",
+      "regime": "R4",
+      "result_sha256": "7846284848c52132cebf15b4a6649cd56c6ff9121ea09f704efbb1c75a06c8f9",
+      "seed_log_sha256": {
+        "20278413": "08b074af5ddcc1b0a639324800d961354e4c966b704faa2e11b747a875e38cac",
+        "20278414": "61213b91c7399de01ca8bb387f27c4d2c7c2bf95005260aaeec28f7e75eba47c"
+      }
+    },
+    {
+      "block": [
+        "R4",
+        15,
+        16
+      ],
+      "job": "s4b_R4_s15_16.json",
+      "regime": "R4",
+      "result_sha256": "a6c577e65d62c3d4ee060c7f5576da14846e7332974eab27bbeb79d86d9e3bcd",
+      "seed_log_sha256": {
+        "20278415": "92741efa4ecf9834723cdacbe2789ce3bd660bc788bef46a365f81a6256d60e4",
+        "20278416": "3d0eb9ed17696ac6c54160f995f0e109dc1cd90da07f987f05f6a82fc721a617"
+      }
+    }
+  ],
+  "labels": "All p-values and UCBs are NOMINAL/approximate (n = 16, skewed gains); p_valid = max(p_t, p_boot) is conservative-leaning, not a guarantee. The dominance audit is a descriptive gate on confirmatory sample means. The union of families is not separately FWER-controlled beyond the single m=15 Holm family. Proxy-only scope under protocol-v1 full-list billing (editor protocol-v1); no physical, universal or cross-index claim.",
+  "manifest_sha256": "eac5453319e3f2070ad899b24f3e0d6a1b61cfc653863626ee966ae9c5234220",
+  "regimes": {
+    "R1": {
+      "diagnostics": {
+        "mu=0": {
+          "calibration_selection_gap": "405/2",
+          "conf_argmin_static_r": 40,
+          "hindsight_envelope_mean": "113193/16"
+        },
+        "mu=25": {
+          "calibration_selection_gap": "29169/16",
+          "conf_argmin_static_r": 9,
+          "hindsight_envelope_mean": "65417/2"
+        },
+        "mu=5": {
+          "calibration_selection_gap": "1925/8",
+          "conf_argmin_static_r": 20,
+          "hindsight_envelope_mean": "227889/16"
+        }
+      },
+      "holm15_rejected": [],
+      "holm6_rejected_report_only": [],
+      "holm9_rejected_report_only": [],
+      "labels": [
+        "OBSTRUCTION (IUT over 15 pairs, each p_valid <= 0.05; scoped to the tested ladder, cost law and generators)"
+      ],
+      "obstruction_all15": true,
+      "pairs": {
+        "A1W|mu=0": {
+          "Delta": "4104991/3997",
+          "UCB95": -23471.08959787343,
+          "UCB_bonf15": -22670.274233044925,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -24947,
+            -27961,
+            -23779,
+            -24260,
+            -29078,
+            -24188,
+            -20604,
+            -23826,
+            -24005,
+            -28070,
+            -24590,
+            -23918,
+            -23986,
+            -20531,
+            -23910,
+            -24015
+          ],
+          "gbar": "-97917/4",
+          "mean_L": "259561/8",
+          "mean_occupancy": 7.5625,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 1.2570490133772e-17,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.03188460516025135,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 1.0,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 35,
+          "sd": 2300.3569722979955,
+          "t": -44.35184333678446
+        },
+        "A1W|mu=25": {
+          "Delta": "277493/160",
+          "UCB95": -7286.383767436579,
+          "UCB_bonf15": -6015.4779536339975,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -8310,
+            -11662,
+            -8194,
+            -5157,
+            -10178,
+            -9862,
+            -4989,
+            -12716,
+            -8870,
+            -13262,
+            -8287,
+            -9799,
+            -7923,
+            -11288,
+            -3822,
+            -4232
+          ],
+          "gbar": "-138551/16",
+          "mean_L": "712047/16",
+          "mean_occupancy": 7.5537109375,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 2.0804563098804756e-10,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.031062019927815654,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999997919544,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 8,
+          "sd": 2925.988197031332,
+          "t": -14.208900446755562
+        },
+        "A1W|mu=5": {
+          "Delta": "4104991/3997",
+          "UCB95": -17980.67296446395,
+          "UCB_bonf15": -17276.88212719044,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -22841,
+            -21219,
+            -17717,
+            -17640,
+            -22646,
+            -17737,
+            -18062,
+            -17642,
+            -17538,
+            -22063,
+            -17996,
+            -17576,
+            -17484,
+            -18348,
+            -17544,
+            -17814
+          ],
+          "gbar": "-301867/16",
+          "mean_L": "557555/16",
+          "mean_occupancy": 7.5537109375,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 7.425727868107332e-17,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.031450431699044094,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999999999999,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 21,
+          "sd": 2021.6522193080918,
+          "t": -39.361281477619784
+        },
+        "A2W|mu=0": {
+          "Delta": "4104991/3997",
+          "UCB95": -2263.314526170539,
+          "UCB_bonf15": -2163.745779800587,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -2518,
+            -2292,
+            -2632,
+            -2378,
+            -2429,
+            -2445,
+            -2026,
+            -2407,
+            -2439,
+            -2579,
+            -2250,
+            -2582,
+            -2347,
+            -1904,
+            -2499,
+            -2379
+          ],
+          "gbar": "-19053/8",
+          "mean_L": "20695/2",
+          "mean_occupancy": 28.9140625,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 1.3187392388363948e-20,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.23145083353467022,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 1.0,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 35,
+          "sd": 194.17135902770696,
+          "t": -70.21927498635351
+        },
+        "A2W|mu=25": {
+          "Delta": "277493/160",
+          "UCB95": -1290.320950893709,
+          "UCB_bonf15": -618.1231206167861,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -1183,
+            -2081,
+            -1666,
+            -287,
+            -1999,
+            -141,
+            -4356,
+            -1194,
+            -7474,
+            -1592,
+            -829,
+            -4423,
+            -871,
+            -3701,
+            -1254,
+            -1134
+          ],
+          "gbar": "-34185/16",
+          "mean_L": "607681/16",
+          "mean_occupancy": 10.1513671875,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 4.182506908864109e-07,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.053989867914872085,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999995817493091,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 8,
+          "sd": 1930.9007213819496,
+          "t": -8.018835369701646
+        },
+        "A2W|mu=5": {
+          "Delta": "4104991/3997",
+          "UCB95": -2626.655126491676,
+          "UCB_bonf15": -1609.0388262040838,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -1619,
+            -1092,
+            -1276,
+            -8732,
+            -4957,
+            -775,
+            -8650,
+            -1207,
+            -4751,
+            -8810,
+            -4639,
+            -4700,
+            -1168,
+            -4658,
+            -818,
+            -4672
+          ],
+          "gbar": "-15631/4",
+          "mean_L": "79553/4",
+          "mean_occupancy": 15.2822265625,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 3.2469988096917907e-06,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.10101805664945597,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999967530011903,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 21,
+          "sd": 2923.1216761081523,
+          "t": -6.752737053464417
+        },
+        "A3W|mu=0": {
+          "Delta": "4104991/3997",
+          "UCB95": -2473.3690846705767,
+          "UCB_bonf15": -2430.9172009679073,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -2582,
+            -2356,
+            -2696,
+            -2442,
+            -2493,
+            -2509,
+            -2746,
+            -2471,
+            -2503,
+            -2643,
+            -2314,
+            -2646,
+            -2411,
+            -2611,
+            -2563,
+            -2443
+          ],
+          "gbar": "-40429/16",
+          "mean_L": "167883/16",
+          "mean_occupancy": 29.7060546875,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 6.667767808450082e-24,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.2382313873352275,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 1.0,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 35,
+          "sd": 121.94382244842636,
+          "t": -116.57271166854402
+        },
+        "A3W|mu=25": {
+          "Delta": "277493/160",
+          "UCB95": -822.0423175868827,
+          "UCB_bonf15": 1494.8949711453743,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -10996,
+            -1585,
+            -14038,
+            532,
+            2246,
+            -2989,
+            2974,
+            -16943,
+            -14899,
+            -758,
+            -959,
+            -3650,
+            -607,
+            -2928,
+            2017,
+            2761
+          ],
+          "gbar": "-29911/8",
+          "mean_L": "316659/8",
+          "mean_occupancy": 12.82421875,
+          "obstruction": {
+            "p_boot": 0.0011998800119988001,
+            "p_t": 0.0024825224171538935,
+            "p_valid": 0.0024825224171538935
+          },
+          "policy_ops_share": 0.07387432872814063,
+          "positive": {
+            "p_boot": 0.9989001099890011,
+            "p_t": 0.9975174775828461,
+            "p_valid": 0.9989001099890011
+          },
+          "r_star_cal": 8,
+          "sd": 6655.445288133119,
+          "t": -3.2894605923717286
+        },
+        "A3W|mu=5": {
+          "Delta": "4104991/3997",
+          "UCB95": -1994.7643297900452,
+          "UCB_bonf15": -1889.3389277858714,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -1683,
+            -2316,
+            -2070,
+            -2180,
+            -2117,
+            -2427,
+            -1708,
+            -2164,
+            -2287,
+            -1651,
+            -2213,
+            -2106,
+            -2092,
+            -2008,
+            -2720,
+            -2237
+          ],
+          "gbar": "-33979/16",
+          "mean_L": "289667/16",
+          "mean_occupancy": 18.1103515625,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 8.268017746263434e-18,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.14188949030679082,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 1.0,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 21,
+          "sd": 276.27491592011506,
+          "t": -45.61696096103288
+        },
+        "A4W|mu=0": {
+          "Delta": "4104991/3997",
+          "UCB95": -2785.2314590653828,
+          "UCB_bonf15": -1737.262124068167,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -4399,
+            -3370,
+            -4243,
+            -4766,
+            -4726,
+            -4802,
+            -3341,
+            -2840,
+            -4090,
+            -3012,
+            -3530,
+            -4621,
+            -4892,
+            560,
+            -4737,
+            -4546
+          ],
+          "gbar": "-61355/16",
+          "mean_L": "188809/16",
+          "mean_occupancy": 39.662109375,
+          "obstruction": {
+            "p_boot": 0.00029997000299970003,
+            "p_t": 1.8998832008266928e-10,
+            "p_valid": 0.00029997000299970003
+          },
+          "policy_ops_share": 0.2898908420679099,
+          "positive": {
+            "p_boot": 0.9998000199980002,
+            "p_t": 0.9999999998100116,
+            "p_valid": 0.9999999998100116
+          },
+          "r_star_cal": 35,
+          "sd": 1359.8075706388263,
+          "t": -14.301157365159083
+        },
+        "A4W|mu=25": {
+          "Delta": "277493/160",
+          "UCB95": -3384.1360301799555,
+          "UCB_bonf15": -1149.2880922378945,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -892,
+            -6980,
+            -10563,
+            -588,
+            -4557,
+            -4238,
+            -1426,
+            -14183,
+            -3305,
+            -2603,
+            -14632,
+            -29,
+            -12603,
+            -19705,
+            3387,
+            -6245
+          ],
+          "gbar": "-49581/8",
+          "mean_L": "336329/8",
+          "mean_occupancy": 12.1630859375,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 8.856886408460764e-05,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.0967441036528151,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999114311359154,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 8,
+          "sd": 6419.642107106387,
+          "t": -4.942304332647777
+        },
+        "A4W|mu=5": {
+          "Delta": "4104991/3997",
+          "UCB95": -2429.7650356966733,
+          "UCB_bonf15": -896.4158624866091,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -2779,
+            -3447,
+            1409,
+            -6693,
+            -4038,
+            -417,
+            -5500,
+            -3182,
+            -622,
+            -5126,
+            -4495,
+            -1186,
+            -18637,
+            -4335,
+            -5097,
+            -5617
+          ],
+          "gbar": "-34881/8",
+          "mean_L": "162725/8",
+          "mean_occupancy": 21.4619140625,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 9.762499784300869e-05,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.18132349871268527,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.999902375002157,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 21,
+          "sd": 4404.573908639367,
+          "t": -4.892317055180754
+        },
+        "ALW|mu=0": {
+          "Delta": "4104991/3997",
+          "UCB95": -127.95060965524955,
+          "UCB_bonf15": -127.71279393896896,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -128,
+            -128,
+            -128,
+            -128,
+            -128,
+            -128,
+            -130,
+            -128,
+            -128,
+            -128,
+            -128,
+            -128,
+            -128,
+            -130,
+            -128,
+            -128
+          ],
+          "gbar": "-513/4",
+          "mean_L": "64753/8",
+          "mean_occupancy": 29.1748046875,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 2.3589824992935696e-50,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.015844825722360355,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 1.0,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 35,
+          "sd": 0.6831300510639732,
+          "t": -6764.556831957872
+        },
+        "ALW|mu=25": {
+          "Delta": "277493/160",
+          "UCB95": -15110.102994451983,
+          "UCB_bonf15": -12512.480050853525,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -20630,
+            -19586,
+            -19382,
+            -8840,
+            -16775,
+            -21675,
+            -7644,
+            -24507,
+            -19719,
+            -18690,
+            -19611,
+            -18943,
+            -19302,
+            -21959,
+            -15437,
+            -15737
+          ],
+          "gbar": "-288437/16",
+          "mean_L": "861933/16",
+          "mean_occupancy": 9.865234375,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 8.474283887908515e-12,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.0037677454080602838,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999999915257,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 8,
+          "sd": 4440.754991646503,
+          "t": -17.80025584584026
+        },
+        "ALW|mu=5": {
+          "Delta": "4104991/3997",
+          "UCB95": -14603.13086618228,
+          "UCB_bonf15": -13774.285327999687,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -15843,
+            -15037,
+            -15174,
+            -19444,
+            -16371,
+            -15357,
+            -15607,
+            -10978,
+            -15243,
+            -15738,
+            -19646,
+            -15169,
+            -15153,
+            -11345,
+            -19183,
+            -15120
+          ],
+          "gbar": "-31301/2",
+          "mean_L": "31631",
+          "mean_occupancy": 14.150390625,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 1.174505605489769e-14,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.005091710750243286,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999999999882,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 21,
+          "sd": 2385.860320024344,
+          "t": -27.96059412789088
+        }
+      },
+      "status": "SCORED",
+      "verdict": "OBSTRUCTION"
+    },
+    "R2": {
+      "diagnostics": {
+        "mu=0": {
+          "calibration_selection_gap": "4231/16",
+          "conf_argmin_static_r": 27,
+          "hindsight_envelope_mean": "132267/8"
+        },
+        "mu=25": {
+          "calibration_selection_gap": "0",
+          "conf_argmin_static_r": 7,
+          "hindsight_envelope_mean": "406863/4"
+        },
+        "mu=5": {
+          "calibration_selection_gap": "1733",
+          "conf_argmin_static_r": 13,
+          "hindsight_envelope_mean": "41856"
+        }
+      },
+      "holm15_rejected": [],
+      "holm6_rejected_report_only": [],
+      "holm9_rejected_report_only": [],
+      "labels": [
+        "OBSTRUCTION (IUT over 15 pairs, each p_valid <= 0.05; scoped to the tested ladder, cost law and generators)"
+      ],
+      "obstruction_all15": true,
+      "pairs": {
+        "A1W|mu=0": {
+          "Delta": "449247/437",
+          "UCB95": -51883.536280726534,
+          "UCB_bonf15": -48195.39410796478,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -59033,
+            -53806,
+            -62500,
+            -52486,
+            -57020,
+            -62492,
+            -49409,
+            -52107,
+            -57478,
+            -30761,
+            -56497,
+            -44540,
+            -74555,
+            -68941,
+            -68094,
+            -64451
+          ],
+          "gbar": "-457085/8",
+          "mean_L": "1211019/16",
+          "mean_occupancy": 6.779052734375,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 3.499210759602385e-13,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.05097773032462744,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999999996501,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 26,
+          "sd": 10487.998746980602,
+          "t": -22.182935591356546
+        },
+        "A1W|mu=25": {
+          "Delta": "1662761/320",
+          "UCB95": -11398.0096919047,
+          "UCB_bonf15": -8392.009750423047,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -15234,
+            -25691,
+            -23255,
+            -9174,
+            -18326,
+            -10547,
+            -15004,
+            -16959,
+            -11751,
+            2780,
+            -10706,
+            -7348,
+            -21497,
+            -22298,
+            -25949,
+            -10008
+          ],
+          "gbar": "-240967/16",
+          "mean_L": "1904863/16",
+          "mean_occupancy": 6.77880859375,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 1.327910187210627e-08,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.05073869694964868,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999867208982,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 7,
+          "sd": 7724.6734383510775,
+          "t": -10.4892799866108
+        },
+        "A1W|mu=5": {
+          "Delta": "146399/64",
+          "UCB95": -32648.069707273848,
+          "UCB_bonf15": -29879.965449390198,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -41123,
+            -37934,
+            -38447,
+            -36112,
+            -36849,
+            -42040,
+            -33090,
+            -38775,
+            -37336,
+            -14946,
+            -40748,
+            -31843,
+            -42305,
+            -41881,
+            -48802,
+            -33873
+          ],
+          "gbar": "-74513/2",
+          "mean_L": "674799/8",
+          "mean_occupancy": 6.779052734375,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 4.595591545877905e-13,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.050777071978578794,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999999995405,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 10,
+          "sd": 7265.1257020554485,
+          "t": -21.771947793724873
+        },
+        "A2W|mu=0": {
+          "Delta": "449247/437",
+          "UCB95": -8039.6379108219935,
+          "UCB_bonf15": -4230.671123444796,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -8304,
+            -8410,
+            -8291,
+            -8530,
+            -7582,
+            -16626,
+            -25931,
+            -8197,
+            -8735,
+            -9437,
+            -8533,
+            -8304,
+            -8245,
+            -8077,
+            -12306,
+            -49849
+          ],
+          "gbar": "-205357/16",
+          "mean_L": "251103/8",
+          "mean_occupancy": 23.71337890625,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 6.94201701263897e-05,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.2609666152933258,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999305798298737,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 26,
+          "sd": 10941.327666048272,
+          "t": -5.068064167255351
+        },
+        "A2W|mu=25": {
+          "Delta": "1662761/320",
+          "UCB95": -8463.36123504234,
+          "UCB_bonf15": -6698.66902315498,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -6323,
+            -12403,
+            -13684,
+            -11629,
+            -7767,
+            -6297,
+            -14439,
+            -6679,
+            -6168,
+            -2251,
+            -10839,
+            -6883,
+            -18671,
+            -17312,
+            -14270,
+            -12063
+          ],
+          "gbar": "-83839/8",
+          "mean_L": "915787/8",
+          "mean_occupancy": 9.70166015625,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 3.730103569081601e-10,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.0875813125504102,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999996269896,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 7,
+          "sd": 4601.154230190507,
+          "t": -13.62788756103135
+        },
+        "A2W|mu=5": {
+          "Delta": "146399/64",
+          "UCB95": -12654.79625275363,
+          "UCB_bonf15": -10021.749916619166,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -11463,
+            -7492,
+            -19667,
+            -19330,
+            -11151,
+            -19734,
+            -15263,
+            -7622,
+            -11854,
+            -3909,
+            -23236,
+            -9373,
+            -27633,
+            -15390,
+            -23082,
+            -27854
+          ],
+          "gbar": "-254053/16",
+          "mean_L": "1007547/16",
+          "mean_occupancy": 10.82177734375,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 2.9312223290132733e-08,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.09930437947009671,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999706877767,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 10,
+          "sd": 7355.216549893914,
+          "t": -9.879136393482261
+        },
+        "A3W|mu=0": {
+          "Delta": "449247/437",
+          "UCB95": -8530.712948437793,
+          "UCB_bonf15": -7204.643388176444,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -8560,
+            -8666,
+            -8547,
+            -8950,
+            -7838,
+            -8972,
+            -21751,
+            -8453,
+            -8991,
+            -9693,
+            -9911,
+            -8562,
+            -8501,
+            -8333,
+            -9938,
+            -17536
+          ],
+          "gbar": "-81601/8",
+          "mean_L": "460051/16",
+          "mean_occupancy": 28.310546875,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 2.7479742774719317e-09,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.33382603233119806,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999972520257,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 26,
+          "sd": 3809.159380143253,
+          "t": -11.790685609172334
+        },
+        "A3W|mu=25": {
+          "Delta": "1662761/320",
+          "UCB95": -8140.940092557608,
+          "UCB_bonf15": -4670.645569834841,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -29532,
+            -18314,
+            -24112,
+            -12551,
+            -13834,
+            -2420,
+            -116,
+            -26201,
+            -14884,
+            -9000,
+            -12800,
+            -11870,
+            -4895,
+            -7699,
+            -12799,
+            5158
+          ],
+          "gbar": "-195869/16",
+          "mean_L": "1859765/16",
+          "mean_occupancy": 10.01025390625,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 1.0161714519355333e-06,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.09456401286666706,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.999998983828548,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 7,
+          "sd": 9357.112633134575,
+          "t": -7.45441091015633
+        },
+        "A3W|mu=5": {
+          "Delta": "146399/64",
+          "UCB95": -12613.657783562929,
+          "UCB_bonf15": -5529.88104346999,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -24746,
+            -14581,
+            -10528,
+            -19672,
+            -25407,
+            -27010,
+            -7747,
+            -33749,
+            -23441,
+            -22719,
+            -30687,
+            -31714,
+            3968,
+            -2672,
+            -23107,
+            -804
+          ],
+          "gbar": "-36827/2",
+          "mean_L": "524055/8",
+          "mean_occupancy": 20.12060546875,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 1.8243033991707318e-06,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.18890321363436263,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999981756966009,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 10,
+          "sd": 11669.102130555433,
+          "t": -7.095999038621718
+        },
+        "A4W|mu=0": {
+          "Delta": "449247/437",
+          "UCB95": -10021.384478384183,
+          "UCB_bonf15": -8751.501312547593,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -9751,
+            -19038,
+            -11264,
+            -6353,
+            -9669,
+            -13723,
+            -7174,
+            -15233,
+            -10736,
+            -14243,
+            -6993,
+            -10113,
+            -17791,
+            -11914,
+            -10019,
+            -11907
+          ],
+          "gbar": "-185921/16",
+          "mean_L": "241385/8",
+          "mean_occupancy": 33.544677734375,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 2.918764426695634e-10,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.37147088675766926,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999997081236,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 26,
+          "sd": 3647.762921184252,
+          "t": -13.869418539424698
+        },
+        "A4W|mu=25": {
+          "Delta": "1662761/320",
+          "UCB95": -5845.061532154818,
+          "UCB_bonf15": -1894.8413331100928,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -23640,
+            -19626,
+            -17077,
+            -15467,
+            -9963,
+            7713,
+            -12318,
+            -26091,
+            -33558,
+            -10900,
+            -1979,
+            -2471,
+            3528,
+            -8016,
+            -2265,
+            -959
+          ],
+          "gbar": "-173089/16",
+          "mean_L": "1836985/16",
+          "mean_occupancy": 10.1064453125,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 2.328634717642613e-05,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.12855370690138826,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999767136528236,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 7,
+          "sd": 11347.080708086698,
+          "t": -5.64521960739636
+        },
+        "A4W|mu=5": {
+          "Delta": "146399/64",
+          "UCB95": -12103.623227595337,
+          "UCB_bonf15": -9311.11504599611,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -23425,
+            -21660,
+            -1719,
+            -25295,
+            -28053,
+            -21118,
+            -12012,
+            -12513,
+            -13044,
+            -23263,
+            -11105,
+            -7431,
+            -11127,
+            -4544,
+            -16233,
+            -15052
+          ],
+          "gbar": "-123797/8",
+          "mean_L": "62568",
+          "mean_occupancy": 20.573974609375,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 7.024667540727016e-08,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.2340749965932593,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999297533246,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 10,
+          "sd": 7691.739741436913,
+          "t": -9.23697887452537
+        },
+        "ALW|mu=0": {
+          "Delta": "449247/437",
+          "UCB95": -17160.704648694365,
+          "UCB_bonf15": -8099.4966702413985,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -33187,
+            -27842,
+            -32624,
+            -27771,
+            -35734,
+            -28731,
+            -516,
+            -23374,
+            -31909,
+            -22827,
+            -36022,
+            -23719,
+            -32982,
+            -35711,
+            -35682,
+            -514
+          ],
+          "gbar": "-429145/16",
+          "mean_L": "362997/8",
+          "mean_occupancy": 19.358642578125,
+          "obstruction": {
+            "p_boot": 0.00019998000199980003,
+            "p_t": 2.730453062288705e-08,
+            "p_valid": 0.00019998000199980003
+          },
+          "policy_ops_share": 0.011600646837301685,
+          "positive": {
+            "p_boot": 0.9999000099990001,
+            "p_t": 0.9999999726954694,
+            "p_valid": 0.9999999726954694
+          },
+          "r_star_cal": 26,
+          "sd": 11215.335869357636,
+          "t": -9.932680749299687
+        },
+        "ALW|mu=25": {
+          "Delta": "1662761/320",
+          "UCB95": -16980.851215888244,
+          "UCB_bonf15": -14228.119967288188,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -21405,
+            -42700,
+            -19569,
+            -18466,
+            -24847,
+            -17670,
+            -22290,
+            -25455,
+            -21900,
+            -21906,
+            -18001,
+            -14146,
+            -6772,
+            -19337,
+            -23741,
+            -8936
+          ],
+          "gbar": "-327141/16",
+          "mean_L": "1991037/16",
+          "mean_occupancy": 7.166015625,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 7.405743253066126e-10,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.00692311791651057,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999992594256,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 7,
+          "sd": 7907.271511874371,
+          "t": -12.971574625453384
+        },
+        "ALW|mu=5": {
+          "Delta": "146399/64",
+          "UCB95": -17099.568461864044,
+          "UCB_bonf15": -14824.453729566272,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -17438,
+            -38483,
+            -18855,
+            -13732,
+            -21211,
+            -18713,
+            -18075,
+            -25125,
+            -13499,
+            -20136,
+            -17435,
+            -29289,
+            -13788,
+            -14255,
+            -17257,
+            -22129
+          ],
+          "gbar": "-79855/4",
+          "mean_L": "536457/8",
+          "mean_occupancy": 9.84423828125,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 3.7638585506371924e-10,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.009769265376952246,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999996236142,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 10,
+          "sd": 6535.309219922191,
+          "t": -13.619085877172877
+        }
+      },
+      "status": "SCORED",
+      "verdict": "OBSTRUCTION"
+    },
+    "R3": {
+      "diagnostics": {
+        "mu=0": {
+          "calibration_selection_gap": "5161/8",
+          "conf_argmin_static_r": 25,
+          "hindsight_envelope_mean": "248143/16"
+        },
+        "mu=25": {
+          "calibration_selection_gap": "0",
+          "conf_argmin_static_r": 8,
+          "hindsight_envelope_mean": "736215/8"
+        },
+        "mu=5": {
+          "calibration_selection_gap": "0",
+          "conf_argmin_static_r": 17,
+          "hindsight_envelope_mean": "591045/16"
+        }
+      },
+      "holm15_rejected": [],
+      "holm6_rejected_report_only": [],
+      "holm9_rejected_report_only": [],
+      "labels": [
+        "OBSTRUCTION (IUT over 15 pairs, each p_valid <= 0.05; scoped to the tested ladder, cost law and generators)"
+      ],
+      "obstruction_all15": true,
+      "pairs": {
+        "A1W|mu=0": {
+          "Delta": "6053711/5875",
+          "UCB95": -66820.24496615464,
+          "UCB_bonf15": -62092.19441549772,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -74883,
+            -43585,
+            -64113,
+            -82992,
+            -93101,
+            -76195,
+            -94933,
+            -57066,
+            -76515,
+            -79151,
+            -79650,
+            -68304,
+            -73696,
+            -65303,
+            -65645,
+            -68715
+          ],
+          "gbar": "-1163847/16",
+          "mean_L": "725963/8",
+          "mean_occupancy": 6.41064453125,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 1.918016926705355e-13,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.04156134679040117,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999999998082,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 29,
+          "sd": 12765.542871176036,
+          "t": -23.11561901850268
+        },
+        "A1W|mu=25": {
+          "Delta": "766361/160",
+          "UCB95": -32347.95646258599,
+          "UCB_bonf15": -29571.04781882067,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -35845,
+            -21289,
+            -30578,
+            -38564,
+            -47996,
+            -33908,
+            -45509,
+            -24189,
+            -34448,
+            -46520,
+            -35021,
+            -38871,
+            -34131,
+            -27732,
+            -40159,
+            -36829
+          ],
+          "gbar": "-571589/16",
+          "mean_L": "2101583/16",
+          "mean_occupancy": 6.4267578125,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 5.03384361678707e-13,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.04161739348506356,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999999994966,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 8,
+          "sd": 7490.049592348059,
+          "t": -21.636208546010025
+        },
+        "A1W|mu=5": {
+          "Delta": "80829/40",
+          "UCB95": -53070.75720253455,
+          "UCB_bonf15": -48562.583765529795,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -63179,
+            -33043,
+            -55870,
+            -65627,
+            -77244,
+            -56979,
+            -77542,
+            -38937,
+            -64402,
+            -63748,
+            -61853,
+            -55262,
+            -62585,
+            -52294,
+            -61827,
+            -54795
+          ],
+          "gbar": "-945187/16",
+          "mean_L": "1583201/16",
+          "mean_occupancy": 6.417236328125,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 6.581497792812418e-13,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.041451987083406805,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999999993419,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 17,
+          "sd": 11504.919366478265,
+          "t": -21.24131792805483
+        },
+        "A2W|mu=0": {
+          "Delta": "6053711/5875",
+          "UCB95": -8260.751088858688,
+          "UCB_bonf15": -5049.659645953532,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -7728,
+            -9857,
+            -11954,
+            -7132,
+            -39551,
+            -9519,
+            -7037,
+            -8418,
+            -6940,
+            -9668,
+            -10070,
+            -9736,
+            -31172,
+            -9429,
+            -9184,
+            -9457
+          ],
+          "gbar": "-49213/4",
+          "mean_L": "484931/16",
+          "mean_occupancy": 24.36572265625,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 1.8084603757910886e-05,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.27566189829068466,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.999981915396242,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 29,
+          "sd": 9223.919662124847,
+          "t": -5.782213801521962
+        },
+        "A2W|mu=25": {
+          "Delta": "766361/160",
+          "UCB95": -15187.945809480932,
+          "UCB_bonf15": -12766.377742405148,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -9419,
+            -15684,
+            -10790,
+            -28833,
+            -25411,
+            -11845,
+            -21569,
+            -12206,
+            -18311,
+            -32220,
+            -19804,
+            -18024,
+            -13299,
+            -12370,
+            -26562,
+            -15437
+          ],
+          "gbar": "-36473/2",
+          "mean_L": "910889/8",
+          "mean_occupancy": 7.348876953125,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 5.568458091419288e-10,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.05971832671968187,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999994431542,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 8,
+          "sd": 6955.999137435254,
+          "t": -13.241092067466822
+        },
+        "A2W|mu=5": {
+          "Delta": "80829/40",
+          "UCB95": -16128.69519295578,
+          "UCB_bonf15": -11763.293794155139,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -20774,
+            -14634,
+            -20940,
+            -36300,
+            -36885,
+            -14766,
+            -41203,
+            -19917,
+            -40271,
+            -5748,
+            -25371,
+            -5388,
+            -29583,
+            -6811,
+            -5295,
+            -22104
+          ],
+          "gbar": "-172995/8",
+          "mean_L": "246001/4",
+          "mean_occupancy": 11.424560546875,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 8.823573330491445e-07,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.10756250758304012,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999991176426669,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 17,
+          "sd": 12539.69639651083,
+          "t": -7.542479260208962
+        },
+        "A3W|mu=0": {
+          "Delta": "6053711/5875",
+          "UCB95": -9109.89574352761,
+          "UCB_bonf15": -8366.217681977512,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -7984,
+            -10113,
+            -9927,
+            -7388,
+            -13509,
+            -9775,
+            -7293,
+            -8674,
+            -11146,
+            -9924,
+            -10326,
+            -9992,
+            -15849,
+            -9685,
+            -9440,
+            -9713
+          ],
+          "gbar": "-80369/8",
+          "mean_L": "448817/16",
+          "mean_occupancy": 28.45458984375,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 9.310653775168995e-13,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.3439976649725835,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.999999999999069,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 29,
+          "sd": 2136.229010039264,
+          "t": -20.740367894195828
+        },
+        "A3W|mu=25": {
+          "Delta": "766361/160",
+          "UCB95": -8130.494985476332,
+          "UCB_bonf15": -4293.166190263646,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            3647,
+            -5967,
+            -19460,
+            -22629,
+            -2785,
+            -9046,
+            -12877,
+            -20663,
+            -7145,
+            -19557,
+            -2868,
+            -12319,
+            -8707,
+            -38472,
+            -1384,
+            -27150
+          ],
+          "gbar": "-103691/8",
+          "mean_L": "108586",
+          "mean_occupancy": 10.56884765625,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 5.552028221512737e-06,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.12403720810958503,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999944479717785,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 8,
+          "sd": 11022.798059022945,
+          "t": -6.44160626184
+        },
+        "A3W|mu=5": {
+          "Delta": "80829/40",
+          "UCB95": -6941.292292696655,
+          "UCB_bonf15": -4901.279425953161,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -8383,
+            -18815,
+            -5563,
+            -913,
+            -11696,
+            -15968,
+            -6114,
+            -4115,
+            -16746,
+            -7371,
+            -7318,
+            -6456,
+            -8081,
+            -7067,
+            -5551,
+            -21995
+          ],
+          "gbar": "-19019/2",
+          "mean_L": "395083/8",
+          "mean_occupancy": 17.883544921875,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 5.260897516065984e-07,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.26208331465802964,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999994739102483,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 17,
+          "sd": 5859.974755349492,
+          "t": -7.870494656635996
+        },
+        "A4W|mu=0": {
+          "Delta": "6053711/5875",
+          "UCB95": -12976.679548045335,
+          "UCB_bonf15": -11817.790613400115,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -11119,
+            -11267,
+            -10720,
+            -12202,
+            -18428,
+            -10811,
+            -14201,
+            -13172,
+            -10696,
+            -14843,
+            -15692,
+            -21078,
+            -13597,
+            -17282,
+            -16797,
+            -19065
+          ],
+          "gbar": "-115485/8",
+          "mean_L": "519049/16",
+          "mean_occupancy": 36.936279296875,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 4.559752389301218e-12,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.373777812884718,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999999954402,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 29,
+          "sd": 3328.929935680033,
+          "t": -18.583802233683986
+        },
+        "A4W|mu=25": {
+          "Delta": "766361/160",
+          "UCB95": -21714.29374231329,
+          "UCB_bonf15": -16422.827659142284,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -31813,
+            -55301,
+            -24371,
+            -33420,
+            -22567,
+            -16558,
+            -20816,
+            -24096,
+            -26291,
+            -14233,
+            -22475,
+            -27096,
+            -27782,
+            -3859,
+            -67654,
+            -35681
+          ],
+          "gbar": "-454013/16",
+          "mean_L": "1984007/16",
+          "mean_occupancy": 11.130859375,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 1.449909230510072e-07,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.1297359533858402,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.999999855009077,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 8,
+          "sd": 15199.83435970603,
+          "t": -8.727876361053038
+        },
+        "A4W|mu=5": {
+          "Delta": "80829/40",
+          "UCB95": -17911.855720513042,
+          "UCB_bonf15": -12601.632586165813,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -34204,
+            -33613,
+            -39974,
+            -31550,
+            -27339,
+            -22528,
+            -28403,
+            -9105,
+            -29468,
+            -416,
+            -9721,
+            -20844,
+            -24915,
+            -18040,
+            -14788,
+            -28937
+          ],
+          "gbar": "-373845/16",
+          "mean_L": "1011859/16",
+          "mean_occupancy": 20.04541015625,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 4.6777714384989794e-08,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.22620728419883293,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999532222856,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 17,
+          "sd": 10653.226251352216,
+          "t": -9.531774469458112
+        },
+        "ALW|mu=0": {
+          "Delta": "6053711/5875",
+          "UCB95": -17709.621457503716,
+          "UCB_bonf15": -13450.810595670859,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -24676,
+            -22768,
+            -27444,
+            -28802,
+            -8579,
+            -26873,
+            -25171,
+            -23982,
+            -19361,
+            -34750,
+            -31177,
+            -23084,
+            -516,
+            -26034,
+            -19835,
+            -31701
+          ],
+          "gbar": "-374753/16",
+          "mean_L": "41427",
+          "mean_occupancy": 19.672607421875,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 4.250538868142854e-09,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.012660825065778357,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999957494611,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 29,
+          "sd": 8566.224882009967,
+          "t": -11.418089872924059
+        },
+        "ALW|mu=25": {
+          "Delta": "766361/160",
+          "UCB95": -25696.841722749865,
+          "UCB_bonf15": -21724.90679992258,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -29195,
+            -36397,
+            -31198,
+            -36244,
+            -39406,
+            -19621,
+            -22369,
+            -20923,
+            -27412,
+            -45219,
+            -33827,
+            -39691,
+            -20843,
+            -11499,
+            -34380,
+            -31818
+          ],
+          "gbar": "-240021/8",
+          "mean_L": "502509/4",
+          "mean_occupancy": 7.311767578125,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 6.28790967969967e-11,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.006903927738678249,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999999371209,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 8,
+          "sd": 8997.470458412186,
+          "t": -15.467627889779113
+        },
+        "ALW|mu=5": {
+          "Delta": "80829/40",
+          "UCB95": -26994.312355789687,
+          "UCB_bonf15": -23455.04426362411,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -31133,
+            -29627,
+            -35461,
+            -18587,
+            -33246,
+            -21849,
+            -30412,
+            -30679,
+            -37087,
+            -37234,
+            -34771,
+            -30854,
+            -19181,
+            -29486,
+            -28426,
+            -33813
+          ],
+          "gbar": "-240923/8",
+          "mean_L": "279965/4",
+          "mean_occupancy": 9.21875,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 3.281809769167194e-13,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.009176637381049556,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999999996718,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 17,
+          "sd": 5769.312563035565,
+          "t": -22.280713446450097
+        }
+      },
+      "status": "SCORED",
+      "verdict": "OBSTRUCTION"
+    },
+    "R4": {
+      "diagnostics": {
+        "mu=0": {
+          "calibration_selection_gap": "2279/2",
+          "conf_argmin_static_r": 37,
+          "hindsight_envelope_mean": "320589/16"
+        },
+        "mu=25": {
+          "calibration_selection_gap": "6109/16",
+          "conf_argmin_static_r": 6,
+          "hindsight_envelope_mean": "1267685/16"
+        },
+        "mu=5": {
+          "calibration_selection_gap": "10301/16",
+          "conf_argmin_static_r": 11,
+          "hindsight_envelope_mean": "579819/16"
+        }
+      },
+      "holm15_rejected": [],
+      "holm6_rejected_report_only": [],
+      "holm9_rejected_report_only": [],
+      "labels": [
+        "OBSTRUCTION (IUT over 15 pairs, each p_valid <= 0.05; scoped to the tested ladder, cost law and generators)"
+      ],
+      "obstruction_all15": true,
+      "pairs": {
+        "A1W|mu=0": {
+          "Delta": "21567/20",
+          "UCB95": -26424.767270147302,
+          "UCB_bonf15": -23582.670897280193,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -32619,
+            -34471,
+            -28611,
+            -37806,
+            -17468,
+            -34585,
+            -21082,
+            -25954,
+            -41006,
+            -21157,
+            -25598,
+            -33215,
+            -36537,
+            -25181,
+            -37570,
+            -21787
+          ],
+          "gbar": "-474647/16",
+          "mean_L": "842565/16",
+          "mean_occupancy": 6.176025390625,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 1.590229118666565e-11,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.08543791873623993,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999999840977,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 31,
+          "sd": 7218.739723513609,
+          "t": -17.035542866219835
+        },
+        "A1W|mu=25": {
+          "Delta": "331189/80",
+          "UCB95": -5828.593104661662,
+          "UCB_bonf15": -3276.474213537671,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -11369,
+            -14260,
+            -6053,
+            -16252,
+            3974,
+            -24538,
+            12,
+            -3117,
+            -18265,
+            -5717,
+            -8410,
+            -6024,
+            -14034,
+            -1776,
+            -8334,
+            -10501
+          ],
+          "gbar": "-18083/2",
+          "mean_L": "184533/2",
+          "mean_occupancy": 6.155517578125,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 1.5567606255246813e-06,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.08448717933562586,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999984432393745,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 4,
+          "sd": 7331.00879824871,
+          "t": -7.192113861955188
+        },
+        "A1W|mu=5": {
+          "Delta": "150793/80",
+          "UCB95": -18334.131786271515,
+          "UCB_bonf15": -14885.736830340296,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -24836,
+            -23508,
+            -23877,
+            -26151,
+            -10318,
+            -28696,
+            -10855,
+            -15986,
+            -30315,
+            -18133,
+            -18406,
+            -30533,
+            -25213,
+            -12123,
+            -28903,
+            -17562
+          ],
+          "gbar": "-345415/16",
+          "mean_L": "968669/16",
+          "mean_occupancy": 6.17333984375,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 3.8430435488749136e-10,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.08509698553498472,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999996156956,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 12,
+          "sd": 6904.554544827639,
+          "t": -13.598762873173
+        },
+        "A2W|mu=0": {
+          "Delta": "21567/20",
+          "UCB95": -8365.014917631133,
+          "UCB_bonf15": -6837.47421279005,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -9821,
+            -7789,
+            -9757,
+            -7540,
+            -6349,
+            -7542,
+            -13370,
+            -6809,
+            -5279,
+            -6148,
+            -10498,
+            -18221,
+            -18338,
+            -13277,
+            -16704,
+            -7167
+          ],
+          "gbar": "-164609/16",
+          "mean_L": "532527/16",
+          "mean_occupancy": 16.540771484375,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 1.562516799418412e-08,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.21491116882336483,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.999999984374832,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 31,
+          "sd": 4387.8889756350945,
+          "t": -10.361622696576864
+        },
+        "A2W|mu=25": {
+          "Delta": "331189/80",
+          "UCB95": -4381.354160219444,
+          "UCB_bonf15": -3227.916029684969,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -5653,
+            -8051,
+            -8197,
+            -6846,
+            -2511,
+            -14185,
+            -2602,
+            -2582,
+            -9736,
+            -3773,
+            -5255,
+            -2875,
+            -7219,
+            -7527,
+            -1806,
+            -4517
+          ],
+          "gbar": "-93335/16",
+          "mean_L": "1424935/16",
+          "mean_occupancy": 6.685791015625,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 2.0642471947943693e-09,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.09947049209115101,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999979357528,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 4,
+          "sd": 3313.2723998840384,
+          "t": -12.040422635155572
+        },
+        "A2W|mu=5": {
+          "Delta": "150793/80",
+          "UCB95": -8535.080275920249,
+          "UCB_bonf15": -7169.6116261509005,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -11654,
+            -8955,
+            -13737,
+            -9732,
+            -10513,
+            -12298,
+            -8475,
+            -3849,
+            -9204,
+            -6323,
+            -9668,
+            -14109,
+            -15229,
+            -4431,
+            -15266,
+            -8825
+          ],
+          "gbar": "-40567/4",
+          "mean_L": "392761/8",
+          "mean_occupancy": 8.60498046875,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 3.080892851379392e-10,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.1339718886839151,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999996919107,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 12,
+          "sd": 3481.9848458410424,
+          "t": -13.815870008009833
+        },
+        "A3W|mu=0": {
+          "Delta": "21567/20",
+          "UCB95": -8366.249684837181,
+          "UCB_bonf15": -7699.8534535421395,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -8173,
+            -8045,
+            -12934,
+            -7796,
+            -8022,
+            -7800,
+            -11381,
+            -7633,
+            -11746,
+            -9111,
+            -8140,
+            -8524,
+            -13008,
+            -8858,
+            -8687,
+            -7425
+          ],
+          "gbar": "-147283/16",
+          "mean_L": "515201/16",
+          "mean_occupancy": 21.972412109375,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 5.561567775491713e-13,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.27259263860124494,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999999994439,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 31,
+          "sd": 1914.2355208193862,
+          "t": -21.488552245855608
+        },
+        "A3W|mu=25": {
+          "Delta": "331189/80",
+          "UCB95": -13237.237113120436,
+          "UCB_bonf15": -9799.40903774932,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -9515,
+            -27596,
+            -17088,
+            -24844,
+            -13496,
+            -12273,
+            -26786,
+            -22436,
+            -15507,
+            -12918,
+            -23532,
+            2293,
+            -12652,
+            -25497,
+            -12443,
+            -20201
+          ],
+          "gbar": "-274491/16",
+          "mean_L": "1606091/16",
+          "mean_occupancy": 9.131591796875,
+          "obstruction": {
+            "p_boot": 0.00019998000199980003,
+            "p_t": 9.807219041240509e-09,
+            "p_valid": 0.00019998000199980003
+          },
+          "policy_ops_share": 0.1309834638816362,
+          "positive": {
+            "p_boot": 0.9999000099990001,
+            "p_t": 0.999999990192781,
+            "p_valid": 0.999999990192781
+          },
+          "r_star_cal": 4,
+          "sd": 7938.440440613425,
+          "t": -10.730344409237356
+        },
+        "A3W|mu=5": {
+          "Delta": "150793/80",
+          "UCB95": -6786.76854683279,
+          "UCB_bonf15": -4354.236883116316,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -5861,
+            -16251,
+            -8080,
+            -2530,
+            -6444,
+            -8446,
+            -26865,
+            -24710,
+            -10928,
+            -6031,
+            -5811,
+            -5784,
+            -5089,
+            -8642,
+            -5253,
+            -10861
+          ],
+          "gbar": "-78793/8",
+          "mean_L": "97605/2",
+          "mean_occupancy": 13.541259765625,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 3.4500486622096188e-06,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.21037109122866252,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999965499513378,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 12,
+          "sd": 6987.492271909859,
+          "t": -6.717166641984874
+        },
+        "A4W|mu=0": {
+          "Delta": "21567/20",
+          "UCB95": -8536.79810686873,
+          "UCB_bonf15": -7600.813834108447,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -9227,
+            -9424,
+            -13943,
+            -8414,
+            -8923,
+            -8832,
+            -14815,
+            -8321,
+            -12719,
+            -3101,
+            -9743,
+            -8982,
+            -11478,
+            -10046,
+            -9346,
+            -8128
+          ],
+          "gbar": "-77721/8",
+          "mean_L": "32710",
+          "mean_occupancy": 22.60546875,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 3.6948735169594313e-11,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.28696690614490983,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999999630512,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 31,
+          "sd": 2688.6321646269625,
+          "t": -16.0579422384431
+        },
+        "A4W|mu=25": {
+          "Delta": "331189/80",
+          "UCB95": -11925.97828482972,
+          "UCB_bonf15": -5538.789592457897,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -16051,
+            -32824,
+            -3685,
+            -20804,
+            -1234,
+            -18009,
+            -23791,
+            -29471,
+            -16661,
+            -23552,
+            -28151,
+            875,
+            -10209,
+            -22457,
+            -25825,
+            -1348
+          ],
+          "gbar": "-273197/16",
+          "mean_L": "1604797/16",
+          "mean_occupancy": 9.09814453125,
+          "obstruction": {
+            "p_boot": 0.00019998000199980003,
+            "p_t": 5.963289522575516e-07,
+            "p_valid": 0.00019998000199980003
+          },
+          "policy_ops_share": 0.1514929131378436,
+          "positive": {
+            "p_boot": 0.9999000099990001,
+            "p_t": 0.9999994036710478,
+            "p_valid": 0.9999994036710478
+          },
+          "r_star_cal": 4,
+          "sd": 10893.00796057575,
+          "t": -7.790199025569683
+        },
+        "A4W|mu=5": {
+          "Delta": "150793/80",
+          "UCB95": -7516.75407339989,
+          "UCB_bonf15": -5720.968333178444,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -2615,
+            -17622,
+            -8832,
+            -21928,
+            -8452,
+            -5650,
+            -2307,
+            -6270,
+            -11871,
+            -8644,
+            -6071,
+            -9889,
+            -13772,
+            -11180,
+            -8225,
+            -13112
+          ],
+          "gbar": "-19555/2",
+          "mean_L": "389847/8",
+          "mean_occupancy": 14.105224609375,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 9.221839425889083e-08,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.23484013455061845,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999077816057,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 12,
+          "sd": 5158.427809581778,
+          "t": -9.043385256521045
+        },
+        "ALW|mu=0": {
+          "Delta": "21567/20",
+          "UCB95": -15356.130163190628,
+          "UCB_bonf15": -13548.579226830416,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -18981,
+            -24599,
+            -22960,
+            -16269,
+            -7996,
+            -20721,
+            -15238,
+            -16117,
+            -14861,
+            -15435,
+            -15838,
+            -23537,
+            -19099,
+            -11113,
+            -27081,
+            -12262
+          ],
+          "gbar": "-282107/16",
+          "mean_L": "650025/16",
+          "mean_occupancy": 15.5048828125,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 1.7015422729980266e-10,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.012867197415484019,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999998298458,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 31,
+          "sd": 5192.2235534659585,
+          "t": -14.413892088687522
+        },
+        "ALW|mu=25": {
+          "Delta": "331189/80",
+          "UCB95": -6246.336552909002,
+          "UCB_bonf15": -3359.202394226214,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -13080,
+            -14443,
+            -3129,
+            -13697,
+            -15583,
+            -34425,
+            -6639,
+            -3516,
+            -17289,
+            -3638,
+            -3524,
+            -3013,
+            -6460,
+            -2218,
+            -8688,
+            -8754
+          ],
+          "gbar": "-9881",
+          "mean_L": "93106",
+          "mean_occupancy": 6.341064453125,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 3.193684813310884e-06,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.010086021530966681,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999968063151867,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 4,
+          "sd": 8293.346361190195,
+          "t": -6.76246325155909
+        },
+        "ALW|mu=5": {
+          "Delta": "150793/80",
+          "UCB95": -15330.076233277578,
+          "UCB_bonf15": -13571.433247329378,
+          "dominance_audit": false,
+          "family": "warm-start arm",
+          "gains": [
+            -18505,
+            -22225,
+            -17325,
+            -13016,
+            -17525,
+            -28016,
+            -9468,
+            -14720,
+            -12827,
+            -20174,
+            -16782,
+            -24439,
+            -20345,
+            -9740,
+            -15520,
+            -20078
+          ],
+          "gbar": "-280705/16",
+          "mean_L": "903959/16",
+          "mean_occupancy": 7.77294921875,
+          "obstruction": {
+            "p_boot": 9.999000099990002e-05,
+            "p_t": 6.789689301442174e-11,
+            "p_valid": 9.999000099990002e-05
+          },
+          "policy_ops_share": 0.011313575081669618,
+          "positive": {
+            "p_boot": 1.0,
+            "p_t": 0.9999999999321031,
+            "p_valid": 1.0
+          },
+          "r_star_cal": 12,
+          "sd": 5051.734559782412,
+          "t": -15.384003074648357
+        }
+      },
+      "status": "SCORED",
+      "verdict": "OBSTRUCTION"
+    }
+  },
+  "rejects": [],
+  "script": "stage4b_analysis.py",
+  "sha256": "0f200c669ae8b8e9e156625fc74aad05c476c10bfa4fc46f542c705766eb8859"
+}

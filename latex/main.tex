@@ -1,0 +1,647 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[margin=0.85in,top=0.85in,bottom=0.88in,headheight=19pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{colortbl}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage[most]{tcolorbox}
+\usepackage{xurl}
+\usepackage[numbers,sort&compress]{natbib}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:\nolinkurl{#1}}}
+\usepackage[
+  colorlinks=true,
+  linkcolor=NavyAccent,
+  citecolor=TealAccent,
+  urlcolor=NavyAccent,
+  pdftitle={Calibrate Once, Don't Adapt: A Preregistered Confirmatory Obstruction for Adaptive Reserve Policies in Exact Incremental Top-k Maintenance},
+  pdfauthor={Keven Crick},
+  pdfsubject={Exact Incremental Top-k Maintenance, Internally Preregistered Confirmatory Obstruction, Online Reserve Adaptation, Break-Even Analysis}
+]{hyperref}
+\emergencystretch=2.6em
+
+% Colorblind-safe palette matching figures
+\definecolor{NavyAccent}{HTML}{1B3B6F}
+\definecolor{TealAccent}{HTML}{0F766E}
+\definecolor{AmberAccent}{HTML}{B45309}
+\definecolor{CrimsonAccent}{HTML}{B91C1C}
+\definecolor{SlateText}{HTML}{334155}
+\definecolor{TintBlue}{HTML}{F0F5FA}
+\definecolor{TintTeal}{HTML}{F0FDFA}
+\definecolor{TintRose}{HTML}{FEF2F2}
+\definecolor{TintAmber}{HTML}{FFFBEB}
+\definecolor{RowShade}{HTML}{F8FAFC}
+
+% Crisp section headings
+\titleformat{\section}{\large\bfseries\color{NavyAccent}}{\thesection}{0.7em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{SlateText}}{\thesubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{11pt plus 3pt minus 2pt}{4pt plus 1pt}
+\titlespacing*{\subsection}{0pt}{8pt plus 2pt minus 1pt}{3pt plus 1pt}
+
+\captionsetup{font=small,labelfont={bf,color=NavyAccent},skip=5pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\color{SlateText}\textit{Calibrate Once, Don't Adapt: Confirmatory Obstruction for Adaptive Top-$k$ Reserves}}
+\fancyhead[R]{\footnotesize\color{SlateText}Preprint --- December 2026}
+\fancyfoot[C]{\footnotesize\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{NavyAccent!35}\leaders\hrule height \headrulewidth\hfill}}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\newtcolorbox{verdictbox}[1]{
+  enhanced, colback=TintRose, colframe=CrimsonAccent,
+  boxrule=0.85pt, arc=2.5pt, left=7pt, right=7pt, top=5pt, bottom=5pt,
+  title={\textbf{#1}}, fonttitle=\small\bfseries, coltitle=white,
+  colbacktitle=CrimsonAccent, attach boxed title to top left={yshift=-2mm,xshift=4mm},
+  boxed title style={arc=2pt,boxrule=0pt,top=2pt,bottom=2pt,left=6pt,right=6pt}
+}
+\newtcolorbox{scopebox}[1]{
+  enhanced, colback=TintBlue, colframe=NavyAccent,
+  boxrule=0.8pt, arc=2.5pt, left=7pt, right=7pt, top=5pt, bottom=5pt,
+  title={\textbf{#1}}, fonttitle=\small\bfseries, coltitle=white,
+  colbacktitle=NavyAccent, attach boxed title to top left={yshift=-2mm,xshift=4mm},
+  boxed title style={arc=2pt,boxrule=0pt,top=2pt,bottom=2pt,left=6pt,right=6pt}
+}
+\newtcolorbox{explorebox}[1]{
+  enhanced, colback=TintAmber, colframe=AmberAccent,
+  boxrule=0.8pt, arc=2.5pt, left=7pt, right=7pt, top=5pt, bottom=5pt,
+  title={\textbf{#1}}, fonttitle=\small\bfseries, coltitle=white,
+  colbacktitle=AmberAccent, attach boxed title to top left={yshift=-2mm,xshift=4mm},
+  boxed title style={arc=2pt,boxrule=0pt,top=2pt,bottom=2pt,left=6pt,right=6pt}
+}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries\color{NavyAccent} Calibrate Once, Don't Adapt: A Preregistered Confirmatory Obstruction for Adaptive Reserve Policies in Exact Incremental Top-\texorpdfstring{$k$}{k} Maintenance}\\[6pt]
+  {\normalsize\color{SlateText}\textit{Internally Preregistered Evaluation, Four-Term Exact Cost Decomposition,\\ Machine-Checked Accounting Identities, and Exploratory Regime-Shift Limits}}\\[9pt]
+  {\normalsize\textbf{Keven Crick}}\\
+  {\small Independent Researcher}\\[4pt]
+  {\footnotesize\color{SlateText}Preprint --- December 2026}
+\end{center}
+\vspace{2pt}
+
+\begin{abstract}
+\noindent
+Exact incremental top-$k$ maintenance over mutable banks preserves a resident reserve of $r$ extra candidates above a certified score boundary so that deletions are absorbed without full-bank rebuilds---creating a classic economic order quantity (EOQ) and ski-rental trade-off between holding cost and rebuild cost. A natural systems intuition is that a causal online controller adapting $r$ to bursty churn should outperform a fixed static reserve. We test this intuition via an \textbf{internally preregistered, outcome-blind confirmatory study} (protocol frozen prior to confirmatory execution and bundled in \nolinkurl{repro/PREANALYSIS_SPEC.md}; not externally timestamped on a public registry), strictly separating a disjoint calibration stage (Stage~1b: 64 seeds, 1,984 static evaluations freezing $r^\star_{\mathrm{cal}}$, rebuild cost $C_{\mathrm{reb}}$, holding slope $\hat{c}_{\mathrm{hold}}$, and positive margin $\Delta$ as exact rationals) from a fresh confirmatory evaluation (Stage~2: 64 disjoint seeds, 2,560 exact runs, \textbf{532,480 per-version answers with 0 mismatches} against from-scratch recomputation) across four synthetic dynamic regimes (\texttt{R1} alternating short, \texttt{R2} bursty shifts, \texttt{R3} rate-matched stationary, \texttt{R4} tie-cluster boundary shocks), three holding prices $\mu \in \{0, 5, 25\}$, and a five-rung cold-started ($r_0{=}0$) causal adaptive ladder (\texttt{A0} baseline window, \texttt{A1} $O(1)$ ring, \texttt{A2} deferred shrink, \texttt{A3} EOQ/ski-rental priced with onset doubling and rational $\lambda$-guard, \texttt{A4} score-gap prefix shaping with boundary tie-cluster completion and forced-split fallback).
+
+\textbf{Preregistered Confirmatory Verdict (Stages 2--4: 180/180 Negative Comparisons Across 12/12 Regime Evaluations):} Writing $\theta = \mathbb{E}[L_\mu(r^\star_{\mathrm{cal}}, S) - L_\mu(\mathrm{arm}, S) \mid r^\star_{\mathrm{cal}}, \Delta]$ for the conditional expected paired gain over fresh seeds, Primary Stage~2 establishes \textbf{OBSTRUCTION in all four regimes (\texttt{R1--R4})}: all 60 ($R$, arm, $\mu$) pairs reject $H_{0,\mathrm{obs}}: \theta \ge \Delta$ under Berger's intersection-union test ($p_{\mathrm{valid}} = \max(p_t, p_{\mathrm{boot}}) \le 0.0002 \ll 0.05$; $B{=}10{,}000$ studentized bootstrap), with \textbf{0/15 Holm step-down positive rejections} per regime (FWER $0.05$), \textbf{0/24 global primary rejections}, and \textbf{0/60 descriptive static-dominance passes}; all 60 mean gains ($-1{,}103$ to $-18{,}920$ units; $-5.2\%$ to $-185.8\%$ of $L^\star_{\mathrm{static}}$) and one-sided 95\% UCBs ($\le -690$) are strictly negative, while static calibration transfers within $\le 1.9\%$ ($5/12$ exact hits). To test whether cold start ($r_0{=}0$) or small bank scale ($N_0{=}256$) drives this obstruction, we ran two sequential preregistered confirmatory follow-on stages on fresh disjoint seeds (128 additional confirmatory seeds, 128 total calibration seeds across Stages 1b/4a, \textbf{3,048,448 total confirmatory per-version exactness checks with 0 mismatches}): \textbf{Stage~3 (warm-started $r_0{=}r^\star_{\mathrm{cal}}$ at $N_0{=}256$, including zero-scan \texttt{ALW})} and \textbf{Stage~4 (warm-started $4\times$ bank size $N_0{=}1024$ with unclipped $R_{\max}{=}127$ and fresh Stage~4a calibration)} both yield \textbf{OBSTRUCTION in 4/4 regimes} ($p_{\mathrm{valid}} \le 0.0025$; \textbf{12/12 regime evaluations}, \textbf{0/180 Holm wins}, \textbf{180/180 negative mean gains}, \textbf{180/180 $\mathrm{UCB}_{95} < 0$}, and \textbf{179/180 $\mathrm{UCB}_{\mathrm{bonf15}} < 0$}). Warm-starting reduces the Stage~2 deficit in 47/60 cells without flipping a single sign, and $4\times$ bank scaling enlarges the relative deficit in 40/60 cells.
+
+\textbf{Exploratory Boundary Analysis (Hermetically Separated, Post Hoc):} To characterize \emph{when} the cost of reacting outweighs adaptation, we machine-check the exact integer/rational four-term accounting decomposition $L_\mu = \mathrm{RB} + \mathrm{MT} + \mathrm{PO} + \mathrm{H}$ and conditional break-even rearrangements in pure-core Lean~4.37.0 (\nolinkurl{AdaptiveReserveBound.lean}, 8 theorems, 0 \texttt{sorry}). Even after stripping 100\% of controller \texttt{policy\_ops} ($\mathrm{PO}{=}0$), adaptive arms still lose to $r^\star_{\mathrm{cal}}$ in \textbf{60/60} confirmatory pairs, and no adaptive arm beats $r^\star_{\mathrm{cal}}(\mu)$ on the mean at any of 9 tested holding prices $\mu \in \{0, 1, 2, 5, 10, 25, 50, 100, 200\}$ (closest: \texttt{R1} $\mu{=}200$, $-0.1\%$, 9/16 seeds). Finally, on a post-hoc constructed alternating-storm map ($m \in \{1,3,6\}$ top deletions/version $\times$ phase length $\tau_p \in \{32,128,512\}$ $\times$ $\mu \in \{5,25,100\}$, 6 seeds/cell, no formal inference), adaptation never wins unanimously at Stage~2's depth ($m{=}1$, 0/9 cells), whereas it beats even the hindsight-best static reserve on 6/6 seeds in 9 of 18 $m \ge 3$ cells (modest proof-of-concept gains of $+1.4\%$ to $+7.5\%$; top-ranked arm: \texttt{A\_low} 5, \texttt{A1} 3, \texttt{A3} 1; unanimous 6/6 wins by arm: \texttt{A3} 7, \texttt{A\_low} 7, \texttt{A1} 3, \texttt{A4} 1), concentrated at intermediate persistence ($\tau_p \in \{32, 128\}$; at the 2-phase-capped $\tau_p{=}512$ only $\mu{=}100$ wins 6/6). All claims are strictly scoped to the deterministic full-list proxy ($N_0 \in \{256, 1024\}$, $D{=}4$, $k{=}5$, $R_{\max} \in \{30, 127\}$, $n{=}16$ seeds/regime per stage, nominal $p$-values); physical wall-clock / hash-indexed systems, production bank scales ($N \ge 10^5$), and potential downstream transfers remain untested future work.
+\end{abstract}
+
+% ============================================================================
+\section{Introduction}
+\label{sec:intro}
+
+Exact computation systems face three recurring resource-allocation questions: how much computation can be avoided via certified screening, how much proactive capacity should be maintained versus paying to rebuild under dynamic mutations (the subject of this paper), and how much numerical precision is required under exact accumulation contracts.
+
+In exact incremental top-$k$ maintenance~\cite{yi2003topk,mouratidis2006topk,ilyas2008topk}, a mutable bank of $N$ scored items undergoes versioned insertions, deletions, score edits, and eligibility flips. Recomputing the exact top-$k$ from scratch on every version requires a full scan of cost $C_{\mathrm{reb}} = \Theta(N)$. A certified boundary cache~\cite{yi2003topk} avoids most rebuilds by retaining a resident sorted prefix $\mathcal{P}$ of $k + r$ eligible items and a boundary key $\beta = \mathcal{P}[-1]$: any version in which at least $k$ eligible items with key $\le \beta$ survive can refresh the exact top-$k$ incrementally without scanning the full bank. Selecting the reserve size $r \ge 0$ creates a holding-versus-rebuild trade-off analogous to Harris's economic order quantity (EOQ)~\cite{harris1990eoq} and Karlin et al.'s ski-rental / snoopy caching problems~\cite{karlin1988snoopy,karlin1994nonuniform}: too small an $r$ triggers frequent full rebuilds, whereas too large an $r$ inflates per-version maintenance and memory holding cost $\mu |\mathcal{P}|$.
+
+Because mutation streams alternate between quiet periods and deletion bursts, systems engineers routinely assume that a \emph{causal online adaptive controller}---monitoring recent depletion, shrinking during calm stretches, and growing during storms---should outperform a single fixed reserve $r^\star$. Yet adaptive controllers are rarely subjected to preregistered, outcome-blind, exactness-audited comparison against a properly calibrated static baseline under honest full-cost accounting (where controller bookkeeping itself is billed).
+
+\paragraph{Methodological Discipline and Core Findings.}
+Following preregistration principles~\cite{nosek2018preregistration}, we internally pre-specified and froze our data generators, deterministic billing proxy, calibration protocol (Stage~1b), five-rung cold-started causal controller ladder (\texttt{A0}--\texttt{A4}), statistical estimators, decision margins $\Delta$, and single per-regime Holm $m{=}15$ gating rule \emph{before} running a single confirmatory seed (summarized in \nolinkurl{repro/PREANALYSIS_SPEC.md}; not externally timestamped on a public registry). Our contributions are fourfold:
+\begin{enumerate}[leftmargin=1.6em,itemsep=2pt]
+  \item \textbf{Three-Stage Outcome-Blind Confirmatory Obstruction (Sections~\ref{sec:protocol}--\ref{sec:confirmatory}):} Across four synthetic dynamic regimes (\texttt{R1--R4}) and three holding prices ($\mu \in \{0, 5, 25\}$), Primary Stage~2 (cold-started \texttt{A0--A4}, $N_0{=}256$), Stage~3 (warm-started $r_0{=}r^\star_{\mathrm{cal}}$ \texttt{A1W--A4W, ALW}, $N_0{=}256$), and Stage~4 (warm-started $4\times$ bank size $N_0{=}1024$, unclipped $R_{\max}{=}127$, fresh Stage~4a calibration) all establish \textbf{OBSTRUCTION in 4/4 regimes}---\textbf{12/12 regime evaluations, 180/180 IUT pairs ($p_{\mathrm{valid}} \le 0.0025$), 0/180 Holm positive rejections, 180/180 negative mean gains, 180/180 $\mathrm{UCB}_{95} < 0$, 179/180 $\mathrm{UCB}_{\mathrm{bonf15}} < 0$, and 0 mismatches across 3,048,448 confirmatory per-version exactness checks}---ruling out both cold start and $4\times$ bank scaling as drivers of the obstruction under this proxy.
+  \item \textbf{Strong Calibration Transfer of Static Reserves (Section~\ref{sec:confirmatory}):} Selecting a single static reserve $r^\star_{\mathrm{cal}}$ on disjoint calibration seeds transfers to fresh confirmatory seeds with a selection gap of at most $459$ proxy units ($\le 1.9\%$ of $\overline{L}_{\mathrm{conf}}(r^\star_{\mathrm{cal}})$), matching the exact confirmatory static optimum in 5/12 cells---even under non-stationary bursty shifts (\texttt{R2}) and tie-cluster boundary shocks (\texttt{R4}).
+  \item \textbf{Exact Four-Term Accounting Identities and Machine-Checked Rational Guard (Sections~\ref{sec:theory} and~\ref{sec:exploratory}):} We formalize the exact integer accounting decomposition $L_\mu = \mathrm{RB} + \mathrm{MT} + \mathrm{PO} + \mathrm{H}$, its definitional break-even rearrangement against an abstract piecewise-static oracle, conditional two-phase endpoint inequalities, and the exact rational $\lambda$-guard / floor-division radicand check in pure-core Lean~4.37.0 (\nolinkurl{AdaptiveReserveBound.lean}, 8 algebraic theorems, 0 \texttt{sorry}; these identities do not formalize cache semantics or establish the empirical map). Post-hoc decomposition reveals that even if 100\% of controller \texttt{policy\_ops} ($\mathrm{PO}$) were free, adaptive policies \emph{still} lose in \textbf{60/60} confirmatory cells due to cold-start rebuild inflation ($\mu{=}0$) and shrink/regrow churn plus occupancy overshoot ($\mu{=}25$).
+  \item \textbf{Exploratory Sensitivity, Constructive Boundary Map, and Runnable Artifact (Sections~\ref{sec:exploratory} and~\ref{sec:conclusion}):} Hermetically separated from the frozen confirmatory verdict, we verify that static $r^\star_{\mathrm{cal}}(\mu)$ beats all tested adaptive arms (including a post-hoc zero-scan controller \texttt{A\_low}) on the mean across 36/36 cells on $\mu \in \{0, 1, 2, 5, 10, 25, 50, 100, 200\}$, and map a 27-cell post-hoc constructed calm/storm boundary showing unanimous 6/6 wins over hindsight-best static ($+1.4\%$ to $+7.5\%$) only when shifts are deep ($m \ge 3$), priced, and at intermediate persistence ($\tau_p \in \{32, 128\}$; at the 2-phase-capped $\tau_p{=}512$ only $\mu{=}100$). All primary receipts, statistical re-aggregation, and runnable Python simulation code are bundled in \texttt{repro/}.
+\end{enumerate}
+
+\begin{scopebox}{Mandatory Scope \& Claim Boundaries (Read Before Interpreting Any Table)}
+\small
+All confirmatory and exploratory costs are evaluated under a \textbf{deterministic operation-count billing proxy} ($D{=}4$ units per dot product, full-list candidate billing) on \textbf{synthetic dynamic generators} ($N_0 \in \{256, 1024\}$, $k{=}5$, $r \in \{0,\dots,R_{\max}\}$ with $R_{\max} \in \{30, 127\}$, $n{=}16$ fresh seeds per regime per stage), spanning both \textbf{cold-started ($r_0{=}0$, Stage~2)} and \textbf{warm-started ($r_0{=}r^\star_{\mathrm{cal}}$, Stages~3--4)} causal controllers. All $p$-values and UCBs are \textbf{nominal} (skewed finite-sample gains; $p_{\mathrm{valid}} = \max(p_t, p_{\mathrm{boot}})$ is conservative-leaning, not a finite-sample guarantee). The obstruction holds strictly for the tested causal ladders (\texttt{A0--A4}, \texttt{A1W--A4W}, \texttt{ALW}), cost law, and synthetic generators---it is \textbf{not} a physical wall-clock claim, a production database claim ($N \ge 10^5$), or a universal impossibility theorem over amortized, non-causal, or hash-indexed/alternative-layout controllers. Potential downstream transfers (KV-cache management, database index maintenance, cloud autoscaling, memory allocation) are noted in Section~\ref{sec:limits} strictly as \textbf{untested hypotheses requiring independent validation}.
+\end{scopebox}
+
+% ============================================================================
+\section{Related Work and Honest Attribution}
+\label{sec:related}
+
+We do \textbf{not} claim algorithmic priority for certified top-$k$ refill buffers, online buffer self-tuning, economic order quantity sizing, ski-rental competitive analysis, or multiple-testing methodology. Table~\ref{tab:prior-art} positions our work honestly against primary Crossref-verified sources.
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Prior-Art Positioning Matrix.} All cited DOIs (except Holm 1979, which has no Crossref DOI) were verified live against Crossref and are printed in the References.}
+\label{tab:prior-art}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.65cm}>{\raggedright\arraybackslash}p{3.15cm}>{\raggedright\arraybackslash}p{4.30cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Lineage} & \textbf{Primary References} & \textbf{Established Prior Mechanism} & \textbf{Scope Gap Addressed Here} \\
+\midrule
+Incremental Top-$k$ Maintenance & Yi et al.~\cite{yi2003topk}, Mouratidis et al.~\cite{mouratidis2006topk}, Babcock \& Olston~\cite{babcock2003topk}, Ilyas et al.~\cite{ilyas2008topk}, Fagin et al.~\cite{fagin2003ta} & Certified top-$k$ view with $k_{\max} = k + r$ refill buffer and analytical/adaptive $k_{\max}$ self-tuning~\cite{yi2003topk}; sliding-window and adaptive-slack distributed monitoring; static middleware aggregation & Internally preregistered, exactness-audited comparison of causal online reserve adaptation vs.\ once-calibrated static $r^\star_{\mathrm{cal}}$ under honest full-cost accounting \\
+\rowcolor{RowShade}
+Inventory \& Online Competitive Control & Harris~\cite{harris1990eoq}, Karlin et al.~\cite{karlin1988snoopy,karlin1994nonuniform} & EOQ $\sqrt{2 d C_{\mathrm{reb}}/\lambda}$ batch sizing, deterministic/randomized ski-rental snoopy caching & Empirical falsification of EOQ/ski-rental controllers in exact incremental top-$k$ under honest monitoring tax and rebuild-gated growth \\
+Preregistered \& Multiple Testing & Nosek et al.~\cite{nosek2018preregistration}, Holm~\cite{holm1979stepdown}, Berger~\cite{berger1982iut}, Hall~\cite{hall1988bootstrap}, Phipson \& Smyth~\cite{phipson2010perm} & Calibration/confirmation splits, Holm step-down FWER control, intersection-union test (IUT), studentized bootstrap-$t$, $(1+\#)/(B+1)$ Monte Carlo $p$-values & End-to-end systems-policy registered evaluation with exact rational manifests, 3,048,448 confirmatory exactness checks, and formal obstruction criteria \\
+\rowcolor{RowShade}
+Formal Verification & de Moura \& Ullrich~\cite{moura2021lean4} & Lean~4 theorem prover and kernel axiom auditing & Pure-core Lean~4.37.0 verification of four-term accounting identities, conditional two-phase inequalities, and rational $\lambda$-guard positivity \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+In particular, Yi et al.~\cite{yi2003topk} introduced both the exact materialized top-$k$ view with a refill buffer of size $k_{\max} = k + r$ (absorbing deletions until fewer than $k$ elements remain above the boundary) \emph{and} an analytical/adaptive self-tuning algorithm that adjusts $k_{\max}$ online in response to observed insertion/deletion rates. Mouratidis et al.~\cite{mouratidis2006topk} extended continuous exact top-$k$ monitoring to sliding windows, Babcock and Olston~\cite{babcock2003topk} introduced adaptive slack/adjustment factors for distributed continuous top-$k$ monitoring, and Ilyas et al.~\cite{ilyas2008topk} surveyed relational top-$k$ maintenance; by contrast, Fagin et al.'s threshold algorithm~\cite{fagin2003ta} addresses static middleware score aggregation across sorted lists rather than mutable incremental deletion streams. Our contribution is strictly (i)~an outcome-blind, internally preregistered calibration-to-confirmation methodology with exhaustive per-version exactness auditing, (ii)~the four-regime confirmatory obstruction showing that our five-rung cold-started causal adaptive ladder---including EOQ~\cite{harris1990eoq} and ski-rental~\cite{karlin1988snoopy} rules---fails to beat a once-calibrated static reserve under honest operation-count billing, and (iii)~an exact four-term accounting decomposition and post-hoc exploratory boundary map delineating when adaptation can or cannot overcome its own overhead.
+
+% ============================================================================
+\section{Certified Boundary Cache, Cost Model, and Accounting Identities}
+\label{sec:theory}
+
+\subsection{Exact Incremental Prefix-Reserve Maintenance}
+Consider a mutable bank $\mathcal{B}_t$ of items $(i, v_i, e_i)$ at discrete version $t = 0, 1, \dots, T-1$, where $v_i \in \mathbb{R}^D$ is a feature vector ($D{=}4$), $e_i \in \{0, 1\}$ is an eligibility bit ($e_i{=}0$ denotes eligible), and a fixed query $q \in \mathbb{R}^D$ defines exact score $s_i = q^\top v_i$. Eligible items are totally ordered by canonical key $\kappa(i) = (-s_i, i)$ (score descending, lowest ID tie-break).
+
+A \textbf{certified boundary cache} with reserve target $r \in \{0, \dots, 30\}$ maintains a sorted resident prefix $\mathcal{P}$ of at most $k + r$ eligible items ($|\mathcal{P}| \le k + r$) together with boundary key $\beta = \mathcal{P}[-1]$ (when $|\mathcal{P}| \ge k$). At each version $t$, an ordered mutation batch updates a set of touched item IDs (insertions, deletions, score edits, or eligibility flips):
+\begin{enumerate}[leftmargin=1.6em,itemsep=1pt]
+  \item Every touched item currently in $\mathcal{P}$ is removed or re-keyed; every newly eligible touched item with key $\kappa(i) \le \beta$ is inserted into the candidate set.
+  \item \textbf{Certify (incremental refresh):} If at least $k$ eligible items with key $\le \beta$ survive in $\mathcal{P}$ after incorporating all touched rows, then no untouched item outside $\mathcal{P}$ can have key $< \beta$, so the top-$k$ prefix of $\mathcal{P}$ is \emph{provably identical} to a full from-scratch recomputation over $\mathcal{B}_t$.
+  \item \textbf{Refine (full rebuild):} If fewer than $k$ eligible items remain at or above $\beta$, the cache scans all eligible items in $\mathcal{B}_t$ to rebuild $\mathcal{P}$ with the exact top $k + r_{\mathrm{next}}$ items and updates $\beta = \mathcal{P}[-1]$.
+\end{enumerate}
+
+\subsection{Deterministic Full-List Billing Proxy and Four-Term Decomposition}
+Every version of every arm is billed deterministically under the frozen full-list operation-count proxy:
+\begin{equation}
+  W \;=\; \underbrace{\mathrm{filter} + D(\mathrm{dots} - \mathrm{rescored})}_{\mathrm{RB}\;(\text{rebuild scan work})}
+  \;+\; \underbrace{\mathrm{cand} + \mathrm{merge} + \mathrm{book} + \mathrm{dirty} + D\,\mathrm{rescored}}_{\mathrm{MT}\;(\text{incremental maintenance work})}
+  \;+\; \underbrace{\mathrm{policy\_ops}}_{\mathrm{PO}\;(\text{controller tax})} \,,
+  \label{eq:cost-identity}
+\end{equation}
+where $D{=}4$ units are charged per dot product, $\mathrm{filter}$ counts bank rows scanned during full rebuilds, $\mathrm{dots}$ counts total $D$-dimensional dot products (split into $\mathrm{rescored}$ touched rows evaluated during incremental updates and $\mathrm{dots} - \mathrm{rescored}$ rows evaluated during rebuilds), $\mathrm{cand}$ charges $|\mathcal{P}|$ plus newly touched eligible keys per updated version (full-list candidate proxy), $\mathrm{book}$ counts mutation-log entries applied to $\mathcal{B}_t$, and $\mathrm{merge} = \mathrm{dirty} = 0$ identically under the full-list proxy (retained for schema compatibility). Static reserves incur $\mathrm{PO} = 0$. Letting cumulative resident occupancy be $R_{\mathrm{sum}} = \sum_{t=0}^{T-1} |\mathcal{P}_t|$ and holding price be $\mu$, the exact objective is
+\begin{equation}
+  L_\mu(\pi) \;=\; W(\pi) + \mu\, R_{\mathrm{sum}}(\pi) \;=\; \mathrm{RB}(\pi) + \mathrm{MT}(\pi) + \mathrm{PO}(\pi) + \mathrm{H}_\mu(\pi) \,,
+  \label{eq:four-term}
+\end{equation}
+with $\mathrm{H}_\mu(\pi) \coloneqq \mu R_{\mathrm{sum}}(\pi)$. Writing $\mathrm{Core}_\mu(\pi) \coloneqq \mathrm{RB}(\pi) + \mathrm{MT}(\pi) + \mathrm{H}_\mu(\pi)$ for the tax-free cost, any policy's cost gap relative to static $r^\star$ rearranges identically against any abstract zero-tax piecewise-static oracle $\pi_{\mathrm{pw}}$ ($\mathrm{PO}(\pi_{\mathrm{pw}}) = 0$).
+
+\begin{theorem}[Machine-Checked Accounting Identities, Conditional Two-Phase Inequalities, and Rational Guard]
+\label{thm:breakeven}
+Let $\mathrm{Regret}_{\mathrm{stat}}(\mu) \coloneqq L_\mu(r^\star) - L_\mu(\pi_{\mathrm{pw}})$ denote the static reserve's excess over an abstract zero-tax tuple $\pi_{\mathrm{pw}}$ ($\mathrm{PO}(\pi_{\mathrm{pw}})=0$), and define
+\begin{align*}
+  \mathrm{Penalty}_{\mathrm{adapt}}(\pi, \pi_{\mathrm{pw}})
+  \;\coloneqq\;& \underbrace{\mathrm{PO}(\pi)}_{\text{monitoring tax}}
+  \;+\; \underbrace{\bigl(\mathrm{RB}(\pi) - \mathrm{RB}(\pi_{\mathrm{pw}})\bigr)}_{\text{adjustment / rebuild churn}} \\
+  &+\; \underbrace{\bigl(\mathrm{MT}(\pi) - \mathrm{MT}(\pi_{\mathrm{pw}})\bigr) + \mu\bigl(R_{\mathrm{sum}}(\pi) - R_{\mathrm{sum}}(\pi_{\mathrm{pw}})\bigr)}_{\text{maintenance \& occupancy mismatch}} \,.
+\end{align*}
+Then over abstract integer/rational cost tuples (machine-checked in {\normalfont\nolinkurl{repro/lean/AdaptiveReserveBound.lean}}, 8 theorems, Lean~4.37.0 {\normalfont\texttt{Init}} only, 0 {\normalfont\texttt{sorry}}, standard kernel axioms only):
+\begin{enumerate}[leftmargin=1.6em,itemsep=1pt]
+  \item \textbf{Definitional Decomposition \& Break-Even Rearrangement ({\normalfont\nolinkurl{cost_gap_decomposition}}, {\normalfont\nolinkurl{breakeven_iff}}, {\normalfont\nolinkurl{obstruction_when_regret_le_penalty}}):}
+  \begin{equation}
+    L_\mu(r^\star) - L_\mu(\pi) > \Delta
+    \;\;\Longleftrightarrow\;\;
+    \mathrm{Regret}_{\mathrm{stat}}(\mu) \;>\; \Delta + \mathrm{Penalty}_{\mathrm{adapt}}(\pi, \pi_{\mathrm{pw}}) \,.
+    \label{eq:breakeven}
+  \end{equation}
+  In particular, whenever $\mathrm{Regret}_{\mathrm{stat}}(\mu) \le \mathrm{Penalty}_{\mathrm{adapt}}(\pi, \pi_{\mathrm{pw}})$, that controller $\pi$ cannot beat static $r^\star$ ($L_\mu(r^\star) \le L_\mu(\pi)$).
+  \item \textbf{Core-Deficit Floor ({\normalfont\nolinkurl{obstruction_from_nonneg_core_deficit}}):} Whenever static pays $\mathrm{PO}(r^\star)=0$, $\mathrm{PO}(\pi) \ge 0$, and tax-free core cost satisfies $\mathrm{Core}_\mu(\pi) \ge \mathrm{Core}_\mu(r^\star)$, paired gain obeys $L_\mu(r^\star) - L_\mu(\pi) \le -\mathrm{PO}(\pi) \le 0$.
+  \item \textbf{Conditional Two-Phase Endpoint Inequalities ({\normalfont\nolinkurl{two_phase_beats_both_static}}, {\normalfont\nolinkurl{two_phase_linear_scaling}}):} Under the explicit additive-cost premises that static $r{=}0$ costs $L_{\mathrm{pw}} + S$ (with $S = k_s C_{\mathrm{reb}}$), static $r{=}\Delta r$ costs $L_{\mathrm{pw}} + H$ (with $H = \mu \Delta r T_c$), and a controller $\pi$ costs $L_{\mathrm{pw}} + C_{\mathrm{adapt}}$ (with $C_{\mathrm{adapt}} = c_{\mathrm{pol}}(T_c + T_s) + C_{\mathrm{switch}}$), if $C_{\mathrm{adapt}} < H$ and $C_{\mathrm{adapt}} < S$ then $\pi$ strictly beats both static endpoints. \emph{Caveat:} beating the two endpoints $r \in \{0, \Delta r\}$ does not by itself rule out superior intermediate static reserves $r' \in (0, \Delta r)$ on convex static cost curves.
+  \item \textbf{Exact Rational $\lambda$-Guard \& Radicand Safety ({\normalfont\nolinkurl{lambda_guard_rat_pos_iff}}, {\normalfont\nolinkurl{isqrt_radicand_nonneg}}):} For rational $\hat{c}_{\mathrm{hold}} = \mathrm{num}/\mathrm{den}$ ($\mathrm{den} > 0$) and integer $\mu$, $\lambda_{\mathrm{eff}} = \hat{c}_{\mathrm{hold}} + \mu > 0$ holds iff $1 \le \mathrm{num} + \mu\,\mathrm{den}$ (covering $0 < \lambda_{\mathrm{eff}} < 1$ at $\mu{=}0$); once $\lambda_{\mathrm{eff}} = l_{\mathrm{num}}/l_{\mathrm{den}} > 0$ and $C_{\mathrm{reb}} = c_{\mathrm{num}}/c_{\mathrm{den}} \ge 0$, the denominator $c_{\mathrm{den}} l_{\mathrm{num}} > 0$ and integer floor-division radicand $\lfloor 2 C_{\mathrm{reb}} / \lambda_{\mathrm{eff}} \rfloor \ge 0$ are guaranteed safe for \texttt{isqrt}.
+\end{enumerate}
+\end{theorem}
+
+\begin{remark}[Scope of Formalization]
+Theorem~\ref{thm:breakeven} consists strictly of machine-checked integer/rational algebraic identities and conditional inequalities over abstract cost tuples: it does \emph{not} formalize dynamic top-$k$ cache semantics, controller execution traces, or an empirical break-even curve, and the abstract piecewise-static oracle $\pi_{\mathrm{pw}}$ is never computed on our empirical data. Conceptually, Eq.~\eqref{eq:breakeven} organizes our empirical diagnosis around two regimes: (i)~when monitoring tax $\mathrm{PO}$ or rebuild-gated lag inflates $\mathrm{Penalty}_{\mathrm{adapt}}$ past $\mathrm{Regret}_{\mathrm{stat}}$, adaptation loses; and (ii)~breaking past obstruction requires large, sustained regime separation paired with low monitoring overhead.
+\end{remark}
+
+% ============================================================================
+\section{Internally Preregistered Experimental Protocol}
+\label{sec:protocol}
+
+\subsection{Phase 1a Diagnostic: Refuting Pure Convexity on Disjoint Pilot Seeds}
+Before designing Stage~2, a 2-seed pilot diagnostic (\nolinkurl{phase1a_envelope_result.json}, seeds \texttt{20273201} and \texttt{20273202}, $T{=}64$, disjoint from all Stage~1b and Stage~2 seeds; Figure~\ref{fig:seeds-p1a}b) compared the baseline adaptive policy \texttt{A0} against the \emph{static mixture envelope}---the lower convex hull of $(R_{\mathrm{sum}}/T, W)$ across static reserves $r \in \{0, \dots, 30\}$. On seed \texttt{20273201}, \texttt{A0} totaled $W{=}9{,}987$ ($+296.7$ above the mixture envelope $9{,}690.3$), yet subtracting its $1{,}231$ \texttt{policy\_ops} dropped it to $8{,}756$---\textbf{$-934.3$ below the mixture envelope}; on seed \texttt{20273202}, \texttt{A0}$-$\texttt{policy\_ops} ($9{,}313$) remained $+890.5$ above the envelope ($8{,}422.5$). This mixed $n{=}2$ diagnostic refuted a naive ``pure convexity'' explanation and motivated our five-rung causal ladder (\texttt{A0}--\texttt{A4}) on fresh seeds.
+
+\subsection{Four Frozen Synthetic Dynamic Regimes}
+All four regimes share $N_0{=}256$, $D{=}4$, $k{=}5$, $r \in \{0,\dots,30\}$, $75\%$ initial eligibility, and three frozen mutation kernels: \texttt{CALM} (4 random deletes + 4 inserts), \texttt{STORM} (global eligible top-1 delete + 3 random deletes + 4 inserts), and \texttt{REPLENISH} (global top-1 delete + 3 random deletes + 2 near-query eligible inserts + 2 random inserts).
+\begin{itemize}[leftmargin=1.6em,itemsep=1pt]
+  \item \textbf{\texttt{R1} (Alternating Short, $T{=}64$):} Fixed 4-phase cycle \texttt{CALM}/\texttt{STORM}/\texttt{REPLENISH}/\texttt{STORM} $\times 16$ versions each.
+  \item \textbf{\texttt{R2} (Bursty Regime Shifts, $T{=}256$):} \texttt{CALM} $0\text{--}111$, \texttt{STORM} $112\text{--}127$, \texttt{REPLENISH} $128\text{--}239$, \texttt{STORM} $240\text{--}255$ (storm duty $32/256 = 0.125$; forced top-1 deletion rate $144/256 = 0.5625$).
+  \item \textbf{\texttt{R3} (Rate-Matched Stationary Control, $T{=}256$):} Time-homogeneous i.i.d.\ per-version kernel draws matching \texttt{R2}'s exact expected mixture ($112/256$ \texttt{CALM}, $32/256$ \texttt{STORM}, $112/256$ \texttt{REPLENISH}), isolating temporal burst structure from marginal event rates.
+  \item \textbf{\texttt{R4} (Content-Informative Tie-Cluster Boundary Shocks, $T{=}256$):} Scalar integer scores embedded in $D{=}4$ ($q=(1,0,0,0)$), clusters of width $\{3,4,5,6\}$ separated by alternating gaps $(1, 8, 1, 8, \dots)$, 8 per-version score perturbations ($\pm 2$), $5\%$ eligibility flips within $|s - s_k| \le 4$, and periodic single-version shocks at $t \bmod 64 = 63$ deleting 12 eligible items from ranks $1\text{--}35$ and inserting 12 tie-creating items from ranks $36\text{--}70$.
+\end{itemize}
+
+\subsection{Stage 1b Frozen Static Calibration (Disjoint Seeds)}
+On 64 calibration seeds (\texttt{20274101--16} through \texttt{20274401--16}; 13 shards, 1,984 static runs), we froze exact rational constants (\nolinkurl{stage1b_manifest.json}) per regime $R$ and $\mu \in \{0, 5, 25\}$:
+\begin{itemize}[leftmargin=1.6em,itemsep=1pt]
+  \item $r^\star_{\mathrm{cal}}[R][\mu] = \arg\min_{r \in 0..30} \overline{L}_\mu(r)$ (smallest-$r$ tie-break) with calibration minimum $L^\star_{\mathrm{cal}}$;
+  \item $C_{\mathrm{reb}} = \sum \mathrm{RB} / \sum \mathrm{rebuilds}$, stored as exact rationals (rounded to $1024.1$, $1043.2$, $1043.8$, $1004.7$ across \texttt{R1--R4});
+  \item $\hat{c}_{\mathrm{hold}}$ = unweighted OLS slope of \texttt{candidate\_keys} on $R_{\mathrm{sum}}$ across all 496 static rows, stored as exact rationals (rounded to $1.0018$, $0.9897$, $0.9883$, $0.9666$---used strictly as a controller input, never billed to $W$);
+  \item Preregistered positive margin $\Delta[R][\mu] = \max(C_{\mathrm{reb}}/4,\; L^\star_{\mathrm{cal}}/20)$ ($\approx 5.0\text{--}6.6\%$ of $L^\star$);
+  \item Rational $\lambda$-guard: $\lambda_{\mathrm{eff}} = \hat{c}_{\mathrm{hold}} + \mu > 0$ checked prior to floor-division and integer square root (Theorem~\ref{thm:breakeven}, Part~4), yielding $r_{\max} = \operatorname{clamp}(\lfloor\sqrt{\lfloor 2 C_{\mathrm{reb}}/\lambda_{\mathrm{eff}}\rfloor}\rfloor - 1, 0, 30) \in \{30, 17, 7\}$ for $\mu \in \{0, 5, 25\}$.
+\end{itemize}
+
+\subsection{Five-Rung Causal Adaptive Ladder and Complete Statistical Specification}
+All adaptive controllers are strictly causal, horizon-oblivious (no access to regime, seed, $T$, or version index $t$), and \textbf{cold-started at $r_0 = 0$} (unlike static $r^\star_{\mathrm{cal}}$, which starts pre-warmed with $k + r^\star_{\mathrm{cal}}$ items at $t=0$---an asymmetry explicitly discussed in Section~\ref{sec:limits}). Complete code-exact update equations appear in Appendix~\ref{app:controllers}; we summarize the five rungs evaluated on 64 fresh disjoint confirmatory seeds (\texttt{20275101--16} through \texttt{20275401--16}, $n{=}16$/regime) alongside all 31 static reserves $r \in \{0,\dots,30\}$:
+\begin{enumerate}[leftmargin=1.6em,itemsep=1pt]
+  \item \textbf{\texttt{A0} (Baseline Window Controller):} 8-version net-depletion window scan, target $\operatorname{clamp}(\lceil 8\bar{\delta}\rceil, 2, 30)$, immediate shrink when target $< r$, growth applied at next rebuild.
+  \item \textbf{\texttt{A1} ($O(1)$ Ring-Buffer Bookkeeping):} Replaces \texttt{A0}'s window scan with an $O(1)$ ring sum; a runtime parity witness asserts identical decisions, $R_{\mathrm{sum}}$, rebuilds, and $W - \mathrm{PO}$ to \texttt{A0} on every version of every seed.
+  \item \textbf{\texttt{A2} (Deferred Shrink):} Identical to \texttt{A1}, except shrinks never truncate mid-cycle; all target changes apply only at lawful rebuilds.
+  \item \textbf{\texttt{A3}($\mu$) (EOQ + Ski-Rental Priced Controller):} Uses $\lambda_{\mathrm{eff}} = \hat{c}_{\mathrm{hold}} + \mu$, EOQ shadow target $r_{\mathrm{shadow}} = \operatorname{clamp}(\lfloor\sqrt{\lfloor 2 \bar{\delta}_+ C_{\mathrm{reb}}/\lambda_{\mathrm{eff}}\rfloor}\rfloor - 1, 0, r_{\max})$, ski-rental immediate shrink to $r{=}0$ when $r \cdot \tau_c \cdot \lambda_{\mathrm{eff}} \ge C_{\mathrm{reb}}$ ($\tau_c$ = consecutive calm versions), onset doubling latch to $\min(r_{\max}, \max(r_{\mathrm{shadow}}, 2\max(1, r_{\mathrm{pre}})))$ on short rebuild cycles ($\tau_{\mathrm{cyc}} \le 8$), and $\lambda$-guard fallback ($r{=}30$).
+  \item \textbf{\texttt{A4}($\mu$) (Score-Gap Prefix Shaping + Boundary Tie Completion with Forced-Split Fallback):} Extends \texttt{A3}($\mu$) at every rebuild by selecting $k{+}31$ eligible candidates, maximizing prefix sum $P(r) = \sum_{i=1}^{r} \bigl(\frac{C_{\mathrm{reb}}}{\bar{\tau}_{\mathrm{cyc}}(1 + \mathrm{gap}_i)} - \lambda_{\mathrm{eff}}\bigr)$ ($r_g$ = smallest maximizer), and attempting to avoid splitting any equal-score tie cluster at rank $k + r_g$ by extending within $k + r_{\max}$ or cutting back to $\ge k$; when neither fits, \texttt{A4} invokes a \texttt{forced\_split} fallback (triggered 197 times across Stage~2 alongside 488 extensions and 394 cutbacks).
+\end{enumerate}
+
+\paragraph{Complete Statistical Specification (Frozen Per-Regime Rules, Never Pooled).}
+For each regime $R$ and each pair $(\mathrm{arm}, \mu)$ in the single 15-member gating family $\mathcal{F}_{15} = \{\texttt{A3}, \texttt{A4}, \texttt{A0}, \texttt{A1}, \texttt{A2}\} \times \{0, 5, 25\}$, define exact integer paired gains $g_i = L_\mu(r^\star_{\mathrm{cal}}, s_i) - L_\mu(\mathrm{arm}, s_i)$ ($i{=}1,\dots,n$ with $n{=}16$), targeting the conditional expected paired gain $\theta = \mathbb{E}[L_\mu(r^\star_{\mathrm{cal}}, S) - L_\mu(\mathrm{arm}, S) \mid r^\star_{\mathrm{cal}}, \Delta]$ over fresh seeds $S$ given the frozen Stage-1b calibration tuple (calibration-selection variance is not propagated into confirmatory $p$-values and is instead audited descriptively in Table~\ref{tab:transfer}). With sample mean $\bar{g}$, sample standard deviation $s$, and $t = (\bar{g} - \Delta)/(s/\sqrt{n})$ ($\nu{=}15$):
+\begin{itemize}[leftmargin=1.6em,itemsep=1pt]
+  \item \textbf{One-sided $t$-test $p$-values:} Testing $H_{0,\mathrm{pos}}: \theta \le \Delta$ vs.\ $H_{1,\mathrm{pos}}: \theta > \Delta$ uses $p_t^{\mathrm{pos}} = 1 - F_{15}(t)$; testing $H_{0,\mathrm{obs}}: \theta \ge \Delta$ vs.\ $H_{1,\mathrm{obs}}: \theta < \Delta$ uses $p_t^{\mathrm{obs}} = F_{15}(t)$ (evaluated via Lentz regularized incomplete beta to $10^{-14}$).
+  \item \textbf{Studentized bootstrap-$t$~\cite{hall1988bootstrap} with Phipson--Smyth adjustment~\cite{phipson2010perm}:} Using a deterministic shared resample-index matrix ($B{=}10{,}000$ resamples of size 16 per regime, giving reproducible cross-arm pairing without altering marginal validity), compute centered studentized statistics $T^{*(b)} = (\bar{g}^{*(b)} - \bar{g}) / (s^{*(b)}/\sqrt{n})$ (treating degenerate $s^{*(b)} = 0$ as $+\infty$ if $\bar{g}^{*(b)} > \bar{g}$, $-\infty$ if $< \bar{g}$, $0$ if equal), and set
+  \[
+    p_{\mathrm{boot}}^{\mathrm{pos}} = \frac{1 + \#\{T^{*(b)} \ge t\}}{B + 1}, \qquad
+    p_{\mathrm{boot}}^{\mathrm{obs}} = \frac{1 + \#\{T^{*(b)} \le t\}}{B + 1}, \qquad
+    p_{\mathrm{valid}}^{\mathrm{pos/obs}} = \max\bigl(p_t^{\mathrm{pos/obs}},\; p_{\mathrm{boot}}^{\mathrm{pos/obs}}\bigr) \,.
+  \]
+  Because $B{=}10{,}000$, the Monte Carlo resolution floor is $1/10{,}001 \approx 0.00010$ (so Table~\ref{tab:verdicts}'s $0.00010$ and $0.00020$ entries correspond to 0 and 1 bootstrap exceedances, whereas $p_t^{\mathrm{obs}} \le 8.5 \times 10^{-8}$ everywhere).
+  \item \textbf{One-sided Upper Confidence Bounds:} For nominal level $\alpha \in \{0.05,\; 0.05/15\}$, define
+  \[
+    \mathrm{UCB}_{1-\alpha} \;=\; \max\!\left(\bar{g} + t_{15,\,1-\alpha}\,\frac{s}{\sqrt{n}},\;\; \bar{g} - T^*_{(\lfloor \alpha B \rfloor)}\,\frac{s}{\sqrt{n}}\right),
+  \]
+  where $T^*_{(j)}$ is the $j$-th 0-indexed sorted studentized bootstrap draw (indices $499$ and $32$ for $\alpha = 0.05$ and $0.05/15$).
+  \item \textbf{Gating Decisions, Multiplicity Asymmetry, and Non-Superiority vs.\ Inferiority:}
+  \begin{itemize}[leftmargin=1.4em,itemsep=1pt]
+    \item \texttt{POSITIVE}: At least one pair in $\mathcal{F}_{15}$ is rejected by Holm's step-down procedure~\cite{holm1979stepdown} (sort $p_{(1)}^{\mathrm{pos}} \le \dots \le p_{(15)}^{\mathrm{pos}}$; reject while $p_{(j)}^{\mathrm{pos}} \le 0.05/(16 - j)$) at per-regime FWER $0.05$, \emph{and} passes the \emph{descriptive} static-dominance gate $\overline{L}_\mu(\mathrm{arm}) < \min_{r \in 0..30} \overline{L}_\mu(r) - \Delta$ on confirmatory sample means, \emph{and} has 0 exactness witnesses. (Running four unpooled per-regime Holm families controls per-regime FWER at $0.05$, not experiment-wide FWER across all four regimes, which has union bound $\le 0.20$; we also report a non-gating \textbf{global primary audit} over the $m{=}24$ family $\{\texttt{A3}, \texttt{A4}\} \times \{0, 5, 25\} \times \{\texttt{R1}, \texttt{R2}, \texttt{R3}, \texttt{R4}\}$ at FWER $0.05$.)
+    \item \texttt{OBSTRUCTION}: All 15 pairs in $\mathcal{F}_{15}$ reject $H_{0,\mathrm{obs}}: \theta \ge \Delta$ at $p_{\mathrm{valid}}^{\mathrm{obs}} \le 0.05$ each (Berger's intersection-union test~\cite{berger1982iut}). Unlike \texttt{POSITIVE}, the joint four-regime \texttt{OBSTRUCTION} claim remains valid at nominal level $\alpha = 0.05$ without multiplicity adjustment, because an intersection of four 15-component intersection nulls is a single 60-component intersection null. Strictly, the IUT proves non-superiority ($\theta < \Delta$); \textbf{strict inferiority ($\theta < 0$)} is established by the stronger secondary finding that all 60 $\mathrm{UCB}_{95}$ and $\mathrm{UCB}_{\mathrm{bonf15}}$ values are strictly negative.
+    \item \texttt{INCONCLUSIVE}: Any outcome satisfying neither criterion.
+  \end{itemize}
+\end{itemize}
+
+% ============================================================================
+\section{Preregistered Confirmatory Results}
+\label{sec:confirmatory}
+
+\subsection{Primary Stage 2 Results (Cold Start, \texorpdfstring{$N_0{=}256$}{N0=256})}
+All 13 confirmatory shards completed with 0 rejects, 0 witnesses, and \textbf{0 mismatches across 532,480 per-version top-$k$ answers} ($40\text{ arms} \times 16\text{ seeds} \times (64 + 3\times 256)\text{ versions}$), with exact bank-hash, cost-identity, reserve-invariant, and \texttt{A0}/\texttt{A1}-parity checks passing on every row.
+
+\begin{verdictbox}{Frozen Preregistered Stage 2 Verdict: OBSTRUCTION in All Four Regimes (R1--R4)}
+\small
+Across all four dynamic regimes (\texttt{R1--R4}), \textbf{0/15} pairs per regime achieve a Holm $m{=}15$ positive rejection (and \textbf{0/24} in the report-only global primary audit over $\{\texttt{A3}, \texttt{A4}\}$), while \textbf{15/15 pairs in every regime (60/60 total)} pass the intersection-union obstruction test at $p_{\mathrm{valid}}^{\mathrm{obs}} \le 0.0002 \ll 0.05$ (establishing $\theta < \Delta$ jointly across all four regimes at nominal $\alpha{=}0.05$). Every causal adaptive policy also shows strict inferiority ($\theta < 0$): all 60 mean gains, all 60 one-sided 95\% UCBs ($\le -690$), and all 60 Bonferroni-$0.05/15$ UCBs ($\le -361$) lie strictly below zero ($\max p_t(\theta \ge 0) = 1.49 \times 10^{-4}$).
+\end{verdictbox}
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Preregistered Confirmatory Verdict Table (Frozen Analysis Rules).} All $p$-values are nominal ($n{=}16$ fresh seeds/regime); $p_{\mathrm{valid}}^{\mathrm{obs}}$ values of $0.00010$ and $0.00020$ reflect the $1/(B+1) = 1/10{,}001$ bootstrap resolution floor ($\max p_t^{\mathrm{obs}} \le 8.5 \times 10^{-8}$). Scoped strictly to the cold-started ladder (\texttt{A0--A4}), deterministic full-list billing proxy, and generators.}
+\label{tab:verdicts}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{3.50cm}>{\centering\arraybackslash}p{2.60cm}>{\centering\arraybackslash}p{2.25cm}>{\centering\arraybackslash}p{2.50cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Regime ($T$, $n{=}16$)} & \textbf{Frozen Verdict} & \textbf{Holm $m{=}15$ Wins} & \textbf{IUT Obstruction ($15/15$)} & \textbf{Max $p_{\mathrm{valid}}^{\mathrm{obs}}$ / Exactness Checks} \\
+\midrule
+\texttt{R1} Alternating Short ($T{=}64$) & \textbf{\color{CrimsonAccent}OBSTRUCTION} & 0 / 15 & True (15 / 15) & $0.00020$ / 0 of 40,960 diffs \\
+\rowcolor{RowShade}
+\texttt{R2} Bursty Shifts ($T{=}256$) & \textbf{\color{CrimsonAccent}OBSTRUCTION} & 0 / 15 & True (15 / 15) & $0.00010$ / 0 of 163,840 diffs \\
+\texttt{R3} Stationary Control ($T{=}256$) & \textbf{\color{CrimsonAccent}OBSTRUCTION} & 0 / 15 & True (15 / 15) & $0.00010$ / 0 of 163,840 diffs \\
+\rowcolor{RowShade}
+\texttt{R4} Tie-Cluster Shocks ($T{=}256$) & \textbf{\color{CrimsonAccent}OBSTRUCTION} & 0 / 15 & True (15 / 15) & $0.00010$ / 0 of 163,840 diffs \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig1_confirmatory_forest_obstruction.pdf}
+  \caption{\textbf{Confirmatory Forest Plot Across All 60 ($R$, Arm, $\mu$) Pairs.} Points show relative paired gain $(L^\star_{\mathrm{static}} - L_{\mathrm{arm}})/L^\star_{\mathrm{static}}$ (\%); thick whiskers extend to the one-sided 95\% UCB and thin whiskers to the Bonferroni-$0.05/15$ UCB. Every single one of the 60 pairs lies strictly to the left of $0\%$---far below the preregistered $+\Delta$ threshold ($\approx +5.0\text{--}6.6\%$)---establishing 4/4 regime obstruction and 60/60 strict inferiority.}
+  \label{fig:forest}
+\end{figure}
+
+Table~\ref{tab:main-results} reports the per-cell confirmatory comparison between the calibration-selected static reserve $r^\star_{\mathrm{cal}}$ and the strongest adaptive arm in each ($R, \mu$) cell, alongside the worst arm gain. Even the \emph{best} adaptive policy in every cell trails static $r^\star_{\mathrm{cal}}$ by $-5.2\%$ (\texttt{R1}, $\mu{=}25$, \texttt{A1}: $-1{,}103$ units, $\mathrm{UCB}_{95} = -690$) to $-81.9\%$ (\texttt{R3}, $\mu{=}0$, \texttt{A4}: $-9{,}589$ units, $\mathrm{UCB}_{95} = -8{,}814$), while the worst policy loses by $-185.8\%$ (\texttt{R1}, $\mu{=}0$, \texttt{A0}: $-7{,}205$ units) and up to $-18{,}920$ units (\texttt{R3}, $\mu{=}0$, \texttt{A0}: $-161.6\%$). Figure~\ref{fig:seeds-p1a}(a) confirms that this loss is consistent across individual seeds: across the 12 best-arm cells ($192$ individual seed comparisons), \textbf{189/192 (98.4\%)} yield non-positive gains.
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Confirmatory Static Comparator vs.\ Best Adaptive Policy (Means Over $n{=}16$ Disjoint Seeds).} All costs are deterministic full-list proxy units; gain $= L^\star_{\mathrm{static}} - L_{\mathrm{arm}}$ (negative means adaptive is worse). Columns are rounded independently to integers from exact rational means (hence 1-unit apparent subtraction differences). All 60 one-sided 95\% UCBs are strictly negative.}
+\label{tab:main-results}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.65cm}>{\raggedleft\arraybackslash}p{0.55cm}>{\raggedleft\arraybackslash}p{0.85cm}>{\raggedleft\arraybackslash}p{1.35cm}>{\raggedleft\arraybackslash}p{0.95cm}>{\centering\arraybackslash}p{1.05cm}>{\raggedleft\arraybackslash}p{1.20cm}>{\raggedleft\arraybackslash}p{1.35cm}>{\raggedleft\arraybackslash}p{1.30cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{$R$} & \textbf{$\mu$} & \textbf{$r^\star_{\mathrm{cal}}$} & \textbf{$L^\star_{\mathrm{static}}$} & \textbf{$\Delta$} & \textbf{Best Arm} & \textbf{Best $L$} & \textbf{Mean Gain} & \textbf{95\% UCB} & \textbf{Worst Arm Gain} \\
+\midrule
+\texttt{R1} & 0  & 22 & 3,878  & 256   & \texttt{A4} & 6,792  & \textbf{$-$2,915} & $-$2,413 & $-$7,205 (\texttt{A0}) \\
+\texttt{R1} & 5  & 9  & 8,959  & 447   & \texttt{A2} & 11,681 & \textbf{$-$2,722} & $-$2,442 & $-$5,715 (\texttt{A3}) \\
+\texttt{R1} & 25 & 4  & 21,231 & 1,044 & \texttt{A1} & 22,335 & \textbf{$-$1,103} & $-$690   & $-$3,815 (\texttt{A3}) \\
+\rowcolor{RowShade}
+\texttt{R2} & 0  & 14 & 13,173 & 660   & \texttt{A4} & 21,587 & \textbf{$-$8,414} & $-$7,683 & $-$17,828 (\texttt{A0}) \\
+\rowcolor{RowShade}
+\texttt{R2} & 5  & 8  & 27,791 & 1,402 & \texttt{A2} & 34,228 & \textbf{$-$6,437} & $-$5,632 & $-$11,655 (\texttt{A0}) \\
+\rowcolor{RowShade}
+\texttt{R2} & 25 & 3  & 68,136 & 3,458 & \texttt{A1} & 71,976 & \textbf{$-$3,840} & $-$2,792 & $-$9,789 (\texttt{A4}) \\
+\texttt{R3} & 0  & 17 & 11,709 & 599   & \texttt{A4} & 21,298 & \textbf{$-$9,589} & $-$8,814 & $-$18,920 (\texttt{A0}) \\
+\texttt{R3} & 5  & 6  & 25,245 & 1,264 & \texttt{A2} & 33,276 & \textbf{$-$8,031} & $-$7,115 & $-$13,615 (\texttt{A0}) \\
+\texttt{R3} & 25 & 3  & 64,260 & 3,262 & \texttt{A2} & 70,360 & \textbf{$-$6,100} & $-$4,531 & $-$14,339 (\texttt{A4}) \\
+\rowcolor{RowShade}
+\texttt{R4} & 0  & 14 & 15,967 & 785   & \texttt{A4} & 25,035 & \textbf{$-$9,069} & $-$8,549 & $-$13,239 (\texttt{A0}) \\
+\rowcolor{RowShade}
+\texttt{R4} & 5  & 5  & 27,633 & 1,371 & \texttt{A2} & 34,443 & \textbf{$-$6,810} & $-$5,943 & $-$10,391 (\texttt{A4}) \\
+\rowcolor{RowShade}
+\texttt{R4} & 25 & 2  & 62,264 & 3,120 & \texttt{A1} & 67,748 & \textbf{$-$5,484} & $-$5,162 & $-$9,726 (\texttt{A4}) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Calibration Transfer of Static Reserves.}
+Figure~\ref{fig:static-frontier} and Table~\ref{tab:transfer} quantify how cleanly static calibration transfers across disjoint seed sets. Because the static cost curve $L_\mu(r)$ is flat near its minimum (particularly at $\mu{=}0$ and $\mu{=}5$), $r^\star_{\mathrm{cal}}$ hits the exact confirmatory static argmin in \textbf{5/12} cells (\texttt{R1} $\mu{=}0,5$; \texttt{R2} $\mu{=}25$; \texttt{R3} $\mu{=}25$; \texttt{R4} $\mu{=}25$) and incurs a worst-case calibration-selection gap of just \textbf{458.9 units ($1.82\%$ of $\overline{L}_{\mathrm{conf}}(r^\star_{\mathrm{cal}})$, $\le 1.9\%$ everywhere)}.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig2_static_frontier_and_calibration.pdf}
+  \caption{\textbf{Confirmatory Static Frontiers $L_\mu(r)/\min_{r'} L_\mu(r')$ and Calibration Transfer.} Stars mark Stage~1b calibrated $r^\star_{\mathrm{cal}}$; open circles mark confirmatory $\arg\min_r L_\mu(r)$ (transfer gap $\le 1.9\%$ everywhere). Dotted lines show the best adaptive arm's cost ratio---strictly above the static optimum in all 12 ($R, \mu$) cells.}
+  \label{fig:static-frontier}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Calibration-Selection Transfer Gap (Non-Gating Diagnostic).} Gap $= \overline{L}_{\mathrm{conf}}(r^\star_{\mathrm{cal}}) - \min_r \overline{L}_{\mathrm{conf}}(r)$ in proxy units (and \% of $\overline{L}_{\mathrm{conf}}(r^\star_{\mathrm{cal}})$), with confirmatory $\arg\min_r$ in parentheses.}
+\label{tab:transfer}
+\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+\textbf{Regime} & \textbf{$\mu = 0$ Gap ($r^\star_{\mathrm{conf}}$)} & \textbf{$\mu = 5$ Gap ($r^\star_{\mathrm{conf}}$)} & \textbf{$\mu = 25$ Gap ($r^\star_{\mathrm{conf}}$)} \\
+\midrule
+\texttt{R1} Alternating Short & \textbf{0.0} (0.00\%, $r{=}22$) & \textbf{0.0} (0.00\%, $r{=}9$) & 197.1 (0.93\%, $r{=}5$) \\
+\texttt{R2} Bursty Shifts     & 165.5 (1.26\%, $r{=}13$) & 7.9 (0.03\%, $r{=}7$) & \textbf{0.0} (0.00\%, $r{=}3$) \\
+\texttt{R3} Stationary        & 176.4 (1.51\%, $r{=}13$) & 458.9 (1.82\%, $r{=}7$) & \textbf{0.0} (0.00\%, $r{=}3$) \\
+\texttt{R4} Tie-Cluster Shock & 189.2 (1.19\%, $r{=}18$) & 252.4 (0.91\%, $r{=}6$) & \textbf{0.0} (0.00\%, $r{=}2$) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig3_per_seed_gains_and_phase1a.pdf}
+  \caption{\textbf{Per-Seed Consistency and Phase 1a Motivation.} \emph{(a)} Individual confirmatory seed gains ($n{=}16$ per cell) for the strongest adaptive arm in each ($R, \mu$) cell: 189/192 seeds are $\le 0$, ruling out outlier-driven means. \emph{(b)} Phase~1a pilot diagnostic (2 disjoint seeds): removing \texttt{policy\_ops} placed \texttt{A0} $-934.3$ below the static mixture envelope on seed \texttt{20273201} yet $+890.5$ above on \texttt{20273202}, motivating the causal ladder \texttt{A1--A4}.}
+  \label{fig:seeds-p1a}
+\end{figure}
+
+
+\subsection{Sequential Preregistered Follow-On Stages: Warm Start (Stage 3) and \texorpdfstring{$4\times$}{4x} Bank Scaling (Stage 4)}
+\label{sec:followon}
+
+Two natural systems objections to Primary Stage~2 are (i)~its \textbf{cold-start asymmetry} (Stage~2 adaptive arms start at $r_0{=}0$ while static $r^\star_{\mathrm{cal}}$ starts pre-warmed at $k + r^\star_{\mathrm{cal}}$) and (ii)~its \textbf{small bank size} ($N_0{=}256$, where $R_{\max}{=}30$ also clipped $r_{\max}$ at $\mu{=}0$). To test each factor one at a time without altering Stage~2's frozen verdict, we preregistered and executed two sequential confirmatory follow-on stages on fresh disjoint seed blocks under the exact same single per-regime Holm $m{=}15$ / Berger IUT gating rules, deterministic full-list proxy, and $B{=}10{,}000$ studentized bootstrap (details in \nolinkurl{repro/PREANALYSIS_SPEC.md}):
+
+\begin{itemize}[leftmargin=1.6em,itemsep=2pt]
+  \item \textbf{Stage~3 (Warm Start at $N_0{=}256$; 64 fresh seeds \texttt{20276101--20276416}, 2,944 runs, 612,352 exactness checks, 0 mismatches):} Replaces parity-redundant \texttt{A0} with the zero-scan controller \texttt{A\_low} and initializes all five arms (\texttt{A1W}, \texttt{A2W}, \texttt{A3W}, \texttt{A4W}, \texttt{ALW}) \emph{warm} at $r_0 = r^\star_{\mathrm{cal}}[R][\mu]$ from Stage~1b ($r_0 \le r_{\max}$ verified in 12/12 cells). Unshaped warm arms select the exact same initial $k + r_0$ prefix as static $r^\star_{\mathrm{cal}}$ at $t{=}0$ with 0 initial \texttt{policy\_ops}, while \texttt{A4W} shapes its initial build with $r_t{=}r_0$. (Because \texttt{A1W} begins with an empty ring, it lawfully shrinks toward $r{=}2$ on an initial \texttt{CALM} version, whereas \texttt{A2W} defers shrinks and \texttt{A3W}/\texttt{A4W}/\texttt{ALW} wait for the ski-rental threshold.)
+  \item \textbf{Stage~4 ($4\times$ Bank Size $N_0{=}1024$ + Warm Start + Unclipped $R_{\max}{=}127$; 64 fresh calibration seeds \texttt{20277*} + 64 fresh confirmatory seeds \texttt{20278*}):} Keeps per-version churn counts fixed so that rebuild cost $C_{\mathrm{reb}} = \Theta(N)$ scales $4\times$ relative to maintenance and $\lambda_{\mathrm{eff}}$---the direction most favorable to proactive reserves. \textbf{Stage~4a calibration} (19 shards, 8,192 static runs over $r \in \{0,\dots,127\}$, 1,703,936 checks) froze exact constants with zero clipping or infeasibility: $C_{\mathrm{reb}} \in [4{,}055.3,\; 4{,}121.7]$, $\hat{c}_{\mathrm{hold}} \in [0.9906,\; 0.9981]$, $r_{\max} = 89 / 35\text{--}36 / 16$ for $\mu = 0/5/25$ (all strictly below $R_{\max}{=}127$), and $r^\star_{\mathrm{cal}} = 35/21/8$ (\texttt{R1}), $26/10/7$ (\texttt{R2}), $29/17/8$ (\texttt{R3}), $31/12/4$ (\texttt{R4}) (all $\le r_{\max}$). \textbf{Stage~4b confirmation} executed all 128 static plus 15 warm-started arms (\texttt{A1W--A4W}, \texttt{ALW}; 27 shards, 9,152 runs, 1,903,616 exactness checks, 0 mismatches; \texttt{A4W} shaping lookahead $k{+}128$).
+\end{itemize}
+
+\begin{verdictbox}{Confirmatory Stages 3 \& 4 Verdict: OBSTRUCTION in 8/8 Regimes (12/12 Overall)}
+\small
+Both Stage~3 (warm-start $N_0{=}256$) and Stage~4b (warm-start $N_0{=}1024$, $R_{\max}{=}127$) yield \textbf{OBSTRUCTION in 4/4 regimes}: \textbf{0/15} Holm positive rejections per regime, \textbf{0/24} global primary rejections, \textbf{0/60} dominance passes, and \textbf{15/15} IUT obstruction passes per regime ($\max p_{\mathrm{valid}}^{\mathrm{obs}} = 0.00020$ in Stage~3; $0.00248$ in Stage~4b). All 60 Stage~3 warm gains ($-1{,}122$ to $-16{,}973$) and all 60 Stage~4b large-$N$ warm gains ($-128$ to $-72{,}740$) are strictly negative with \textbf{120/120 $\mathrm{UCB}_{95} < 0$} (largest $-773.1$ in Stage~3; $-128.0$ in Stage~4b) and \textbf{119/120 $\mathrm{UCB}_{\mathrm{bonf15}} < 0$} (one skewed cell, \texttt{R1 A3W} $\mu{=}25$ in Stage~4b, has $\bar{g} = -3{,}738.9$, $\mathrm{UCB}_{95} = -822.0$, and $\mathrm{UCB}_{\mathrm{bonf15}} = +1{,}494.9$). Combined across Stages~2, 3, and 4b: \textbf{12/12 regimes OBSTRUCTION}, \textbf{180/180 negative mean gains}, \textbf{180/180 $\mathrm{UCB}_{95} < 0$}, \textbf{179/180 $\mathrm{UCB}_{\mathrm{bonf15}} < 0$}, and \textbf{3,048,448 confirmatory exactness checks with 0 mismatches}.
+\end{verdictbox}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig4_warmstart_and_largen_confirmatory.pdf}
+  \caption{\textbf{Three-Stage Confirmatory Comparison (Stage~2 Cold $N_0{=}256$ vs.\ Stage~3 Warm $N_0{=}256$ vs.\ Stage~4b Warm $N_0{=}1024$).} \emph{(a)} Best adaptive arm's relative gain (\% of $L^\star_{\mathrm{static}}$) and one-sided 95\% UCB (horizontal ticks) across all 12 ($R, \mu$) cells: warm-starting trims low-$\mu$ deficits without ever reaching $0\%$, while $4\times$ bank scaling does not reverse the obstruction. \emph{(b)} Complete distribution of all 180 preregistered confirmatory pairs (60 per stage; black bars = stage medians): 180/180 lie strictly below $0\%$ with 180/180 $\mathrm{UCB}_{95} < 0$.}
+  \label{fig:s34}
+\end{figure}
+
+Table~\ref{tab:s34-summary} and Figure~\ref{fig:s34} summarize both follow-on stages alongside unpaired descriptive cross-stage diagnostics (disjoint seeds; non-gating):
+\begin{enumerate}[leftmargin=1.6em,itemsep=1pt]
+  \item \textbf{Cold start is not the driver (Stage~3 vs.\ Stage~2):} Warm-starting narrows the mean deficit in \textbf{47/60} cells relative to Stage~2's cold arms---most strongly at $\mu{=}0$, where \texttt{A2W} closes up to 65\% of its deficit on \texttt{R1} ($-5{,}004 \to -1{,}742$) and \texttt{A3W} closes up to 50\% ($-3{,}685 \to -1{,}838$)---while worsening \texttt{A4W} at $\mu{=}25$ in all 4 regimes (initial shaping plus churn). Crucially, warm-starting \emph{never flips a single sign} (even for zero-scan \texttt{ALW}), while static calibration continues to transfer cleanly ($5/12$ exact hits, max gap $4.35\%$).
+  \item \textbf{$4\times$ bank scaling deepens the deficit (Stage~4b vs.\ Stage~3):} At $N_0{=}1024$ with unclipped $R_{\max}{=}127$, absolute deficits grow in \textbf{56/60} cells and relative deficits grow in \textbf{40/60} cells. Because each mis-timed shrink now triggers a $4\times$-more-expensive rebuild ($C_{\mathrm{reb}} \approx 4{,}100$), \texttt{A1W}'s $v{=}0$ shrink drives losses to $-129.0\%\text{--}-404.0\%$ of $L^\star_{\mathrm{static}}$ at $\mu{=}0$ (up to $-72{,}740$ units on \texttt{R3}). Even the single closest cell across all 180 confirmatory pairs (\texttt{R1 ALW} $\mu{=}0$ in Stage~4b) still loses by $-128.2$ units ($-1.6\%$ of $L^\star_{\mathrm{static}}$, $\mathrm{UCB}_{95} = -128.0$, against $\Delta = 1{,}027$), while static calibration transfers within $\le 5.09\%$ ($3/12$ exact hits).
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Follow-On Confirmatory Stages 3 (Warm Start, $N_0{=}256$) and 4b (Warm Start, $N_0{=}1024$, $R_{\max}{=}127$).} Means over $n{=}16$ fresh disjoint seeds per regime per stage; columns rounded independently. All 120 mean gains and one-sided 95\% UCBs are strictly negative (OBSTRUCTION in 8/8 regime evaluations; $\max p_{\mathrm{valid}}^{\mathrm{obs}} = 0.00020$ in Stage~3 and $0.00248$ in Stage~4b).}
+\label{tab:s34-summary}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\begin{tabular}{@{}cc|rrccr|rrccr@{}}
+\toprule
+ & & \multicolumn{5}{c|}{\textbf{Stage 3: Warm Start ($N_0{=}256$, $R_{\max}{=}30$)}} & \multicolumn{5}{c}{\textbf{Stage 4b: Warm Start ($N_0{=}1024$, $R_{\max}{=}127$)}} \\
+\cmidrule(lr){3-7}\cmidrule(lr){8-12}
+\textbf{$R$} & \textbf{$\mu$} & $r^\star_{\mathrm{cal}}$ & $L^\star_{\mathrm{static}}$ & Best Arm (Gain, \%) & $\mathrm{UCB}_{95}$ & Worst Arm & $r^\star_{\mathrm{cal}}$ & $L^\star_{\mathrm{static}}$ & Best Arm (Gain, \%) & $\mathrm{UCB}_{95}$ & Worst Arm \\
+\midrule
+\texttt{R1} & 0  & 22 & 3,968  & \texttt{A2W} ($-$1,742, $-$43.9\%) & $-$1,653 & $-$6,157 (\texttt{A1W})  & 35 & 7,966   & \texttt{ALW} ($-$128, $-$1.6\%)     & $-$128   & $-$24,479 (\texttt{A1W}) \\
+\texttt{R1} & 5  & 9  & 8,850  & \texttt{A2W} ($-$1,676, $-$18.9\%) & $-$1,301 & $-$5,711 (\texttt{ALW})  & 21 & 15,981  & \texttt{A3W} ($-$2,124, $-$13.3\%)  & $-$1,995 & $-$18,867 (\texttt{A1W}) \\
+\texttt{R1} & 25 & 4  & 21,021 & \texttt{A1W} ($-$1,122, $-$5.3\%)  & $-$773   & $-$4,242 (\texttt{A4W})  & 8  & 35,844  & \texttt{A2W} ($-$2,137, $-$6.0\%)   & $-$1,290 & $-$18,027 (\texttt{ALW}) \\
+\rowcolor{RowShade}
+\texttt{R2} & 0  & 14 & 13,499 & \texttt{ALW} ($-$5,863, $-$43.4\%) & $-$5,314 & $-$15,177 (\texttt{A1W}) & 26 & 18,553  & \texttt{A3W} ($-$10,200, $-$55.0\%) & $-$8,531 & $-$57,136 (\texttt{A1W}) \\
+\rowcolor{RowShade}
+\texttt{R2} & 5  & 8  & 28,221 & \texttt{A2W} ($-$5,826, $-$20.6\%) & $-$5,336 & $-$9,819 (\texttt{A3W})  & 10 & 47,093  & \texttt{A4W} ($-$15,475, $-$32.9\%) & $-$12,104 & $-$37,256 (\texttt{A1W}) \\
+\rowcolor{RowShade}
+\texttt{R2} & 25 & 3  & 68,368 & \texttt{A1W} ($-$2,856, $-$4.2\%)  & $-$2,072 & $-$11,282 (\texttt{A4W}) & 7  & 103,994 & \texttt{A2W} ($-$10,480, $-$10.1\%) & $-$8,463 & $-$20,446 (\texttt{ALW}) \\
+\texttt{R3} & 0  & 17 & 12,308 & \texttt{ALW} ($-$7,183, $-$58.4\%) & $-$6,439 & $-$16,973 (\texttt{A1W}) & 29 & 18,005  & \texttt{A3W} ($-$10,046, $-$55.8\%) & $-$9,110 & $-$72,740 (\texttt{A1W}) \\
+\texttt{R3} & 5  & 6  & 25,546 & \texttt{A2W} ($-$6,420, $-$25.1\%) & $-$5,812 & $-$11,892 (\texttt{A1W}) & 17 & 39,876  & \texttt{A3W} ($-$9,510, $-$23.8\%)  & $-$6,941 & $-$59,074 (\texttt{A1W}) \\
+\texttt{R3} & 25 & 3  & 64,073 & \texttt{A2W} ($-$5,092, $-$7.9\%)  & $-$4,302 & $-$16,498 (\texttt{A4W}) & 8  & 95,625  & \texttt{A3W} ($-$12,961, $-$13.6\%) & $-$8,131 & $-$35,724 (\texttt{A1W}) \\
+\rowcolor{RowShade}
+\texttt{R4} & 0  & 14 & 15,853 & \texttt{ALW} ($-$4,891, $-$30.9\%) & $-$4,153 & $-$10,293 (\texttt{A1W}) & 31 & 22,995  & \texttt{A3W} ($-$9,205, $-$40.0\%)  & $-$8,366 & $-$29,665 (\texttt{A1W}) \\
+\rowcolor{RowShade}
+\texttt{R4} & 5  & 5  & 27,640 & \texttt{ALW} ($-$4,169, $-$15.1\%) & $-$3,566 & $-$8,593 (\texttt{A3W})  & 12 & 38,953  & \texttt{A4W} ($-$9,778, $-$25.1\%)  & $-$7,517 & $-$21,588 (\texttt{A1W}) \\
+\rowcolor{RowShade}
+\texttt{R4} & 25 & 2  & 61,574 & \texttt{A1W} ($-$4,757, $-$7.7\%)  & $-$4,515 & $-$10,342 (\texttt{A4W}) & 4  & 83,225  & \texttt{A2W} ($-$5,833, $-$7.0\%)   & $-$4,381 & $-$17,156 (\texttt{A3W}) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ============================================================================
+\section{Exploratory Boundary Analysis (Post Hoc, Not Preregistered, Non-Gating)}
+\label{sec:exploratory}
+
+\begin{explorebox}{Hermetic Separation Notice (Post-Hoc Exploratory Analysis Only)}
+\small
+Everything in this section is \textbf{exploratory, post hoc, and non-gating}. It never modifies, re-tunes, or overrides the frozen preregistered Stages~2--4 verdicts in Section~\ref{sec:confirmatory}. Its sole purpose is to explain \emph{mechanistically} why the 60/60 obstruction occurred and to probe the boundary conditions under which causal adaptation can or cannot break even.
+\end{explorebox}
+
+\subsection{Exact Four-Term Cost Decomposition (\texorpdfstring{$\mathrm{RB}+\mathrm{MT}+\mathrm{PO}+\mathrm{H}$}{RB+MT+PO+H})}
+Applying Eq.~\eqref{eq:four-term} across all 60 confirmatory pairs reveals that \textbf{even if 100\% of controller \texttt{policy\_ops} ($\mathrm{PO}$) were removed for free---an accounting no causal controller can actually achieve---every adaptive arm still costs more than $r^\star_{\mathrm{cal}}$ in all 60/60 comparisons} (Figure~\ref{fig:mechanism}a; Table~\ref{tab:decomp}). Three distinct failure forces emerge across the ladder:
+\begin{enumerate}[leftmargin=1.6em,itemsep=1pt]
+  \item \textbf{Cold-Start Rebuild Inflation at Low $\mu$ ($\Delta\mathrm{RB}$):} Because causal arms cold-start at $r_0{=}0$ and grow only at lawful rebuilds, \texttt{A1} pays $7.8\text{--}17.5$ full rebuilds per run versus $1.1\text{--}3.3$ for static $r^\star_{\mathrm{cal}}$ ($\Delta\mathrm{RB} = +6{,}761$ to $+16{,}459$). Deferring shrinks (\texttt{A2}) cuts rebuilds by $2.1\text{--}6.4$ per run, and EOQ/doubling + gap shaping (\texttt{A3}/\texttt{A4}) brings rebuilds down to near-static levels ($2.4\text{--}3.6$---even slightly \emph{fewer} than static on \texttt{R2} $\mu{=}0$, $\Delta\mathrm{RB} = -350.2$), yet \texttt{A3}/\texttt{A4} then pay $24.1\%\text{--}36.2\%$ of total work in $\mathrm{PO}$ (ratio of regime totals $\sum\mathrm{PO}/\sum W$; $+1{,}819$ to $+8{,}452$ units) plus higher maintenance $\Delta\mathrm{MT}$ from overshooting occupancy ($19.4\text{--}23.8$ vs.\ $14.7$ on \texttt{R2} $\mu{=}0$).
+  \item \textbf{Shrink/Regrow Churn at High $\mu$ ($\Delta\mathrm{RB} + \Delta\mathrm{H}$):} At $\mu{=}25$, \texttt{A3} and \texttt{A4} trigger $0.8\text{--}3.9$ ski-rental shrinks followed by $0.4\text{--}1.8$ onset doublings per trace. Instead of saving rebuilds, this oscillation pushes rebuilds \emph{above} static ($18.9\text{--}19.2$ vs.\ $16.2$ on \texttt{R2}; $16.1\text{--}18.3$ vs.\ $12.3$ on \texttt{R3}), imposing a simultaneous triple penalty ($\Delta\mathrm{RB} > 0$, $\Delta\mathrm{PO} > 0$, and $\Delta\mathrm{H} > 0$) on \texttt{R2}, \texttt{R3}, and \texttt{R4} \texttt{A3} (while \texttt{R1} \texttt{A3}/\texttt{A4} and \texttt{R4} \texttt{A4} have $\Delta\mathrm{H} < 0$; Figure~\ref{fig:mechanism}b and Table~\ref{tab:decomp}).
+  \item \textbf{Monitoring Tax Floor ($\mathrm{PO}$):} Under the full-list proxy, checking touched-row membership against $\mathcal{P}$ adds $O(|\mathcal{P}|)$ \texttt{policy\_ops} on every version ($\mathrm{PO} = 8.0\%\text{--}36.2\%$ of $W$), whereas static reserves pay $\mathrm{PO} = 0$.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Exploratory Exact Four-Term Cost Decomposition ($\Delta L = \Delta\mathrm{RB} + \Delta\mathrm{MT} + \Delta\mathrm{PO} + \Delta\mathrm{H}$ vs.\ Static $r^\star_{\mathrm{cal}}$).} Post hoc, descriptive means over 16 confirmatory seeds for representative regimes \texttt{R2} (bursty) and \texttt{R4} (tie shocks); columns rounded independently. Ski-rental shrink and onset-doubling counters are instrumented only for \texttt{A3}/\texttt{A4} (`-- / --' for \texttt{A1}/\texttt{A2}; \texttt{A1} executes immediate window shrinks without ski-rental counters). Even subtracting $\Delta\mathrm{PO}$ leaves $\Delta L - \Delta\mathrm{PO} > 0$ in all 60/60 ($R, \mu$, arm) cells.}
+\label{tab:decomp}
+\scriptsize
+\setlength{\tabcolsep}{3.6pt}
+\begin{tabular}{@{}lcrrrrrrrc@{}}
+\toprule
+\textbf{Cell} & \textbf{Arm} & \textbf{$\Delta L$} & \textbf{$\Delta\mathrm{RB}$} & \textbf{$\Delta\mathrm{MT}$} & \textbf{$\Delta\mathrm{PO}$} & \textbf{$\Delta\mathrm{H}$} & \textbf{$\Delta L - \Delta\mathrm{PO}$} & \textbf{Rebuilds (vs.\ $r^\star$)} & \textbf{Shrinks / Dbl} \\
+\midrule
+\texttt{R2} $\mu{=}0$  & \texttt{A1} & $+16{,}576$ & $+14{,}853$ & $-2{,}064$ & $+3{,}787$ & $0$ & $+12{,}789$ & 17.5 (vs.\ 3.3) & -- / -- \\
+\texttt{R2} $\mu{=}0$  & \texttt{A2} & $+10{,}636$ & $+8{,}116$  & $-1{,}664$ & $+4{,}184$ & $0$ & $+6{,}452$  & 11.1 (vs.\ 3.3) & -- / -- \\
+\texttt{R2} $\mu{=}0$  & \texttt{A3} & $+11{,}048$ & $+307$      & $+2{,}289$ & $+8{,}452$ & $0$ & $+2{,}596$  & 3.6 (vs.\ 3.3)  & 0.1 / 0.1 \\
+\texttt{R2} $\mu{=}0$  & \texttt{A4} & $+8{,}414$  & $\mathbf{-350}$ & $+1{,}168$ & $+7{,}596$ & $0$ & $+818$ & \textbf{3.0} (vs.\ 3.3) & 0.1 / 0.0 \\
+\rowcolor{RowShade}
+\texttt{R2} $\mu{=}25$ & \texttt{A1} & $+3{,}840$  & $+1{,}354$  & $-62$      & $+3{,}787$ & $-1{,}239$ & $+53$       & 17.5 (vs.\ 16.2) & -- / -- \\
+\rowcolor{RowShade}
+\texttt{R2} $\mu{=}25$ & \texttt{A2} & $+7{,}769$  & $-5{,}383$  & $+338$     & $+4{,}184$ & $+8{,}630$ & $+3{,}585$  & 11.1 (vs.\ 16.2) & -- / -- \\
+\rowcolor{RowShade}
+\texttt{R2} $\mu{=}25$ & \texttt{A3} & $+8{,}926$  & $+3{,}031$  & $+47$      & $+4{,}196$ & $+1{,}652$ & $+4{,}730$  & 19.2 (vs.\ 16.2) & 3.2 / 1.8 \\
+\rowcolor{RowShade}
+\texttt{R2} $\mu{=}25$ & \texttt{A4} & $+9{,}789$  & $+2{,}697$  & $+53$      & $+5{,}269$ & $+1{,}770$ & $+4{,}520$  & 18.9 (vs.\ 16.2) & 3.4 / 1.1 \\
+\texttt{R4} $\mu{=}0$  & \texttt{A4} & $+9{,}069$  & $+150$      & $+1{,}123$ & $+7{,}796$ & $0$ & $+1{,}273$  & 2.9 (vs.\ 2.8)  & 0.0 / 0.0 \\
+\texttt{R4} $\mu{=}25$ & \texttt{A4} & $+9{,}726$  & $+4{,}803$  & $-24$      & $+5{,}464$ & $-517$ & $+4{,}262$  & 16.1 (vs.\ 11.3) & 2.7 / 0.4 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig5_exploratory_mechanism_decomposition.pdf}
+  \caption{\textbf{Exploratory Post-Hoc Mechanism Decomposition (Non-Gating).} \emph{(a)} Normalized cost anatomy ($W_{\mathrm{core}} = W - \mathrm{PO}$, holding $\mu R_{\mathrm{sum}}$, and controller tax \texttt{policy\_ops}) relative to Static $r^\star_{\mathrm{cal}} = 1.0$: blue+teal alone exceeds $1.0$ on all 60/60 comparisons. \emph{(b)} Rebuilds vs.\ mean occupancy on \texttt{R2}: at $\mu{=}0$, \texttt{A4(0)} reaches the static rebuild floor only by overshooting occupancy ($19.4$ vs.\ $14.7$); at $\mu{=}25$, \texttt{A3(25)}/\texttt{A4(25)} sit strictly \emph{above} the static Pareto frontier due to shrink/regrow churn.}
+  \label{fig:mechanism}
+\end{figure}
+
+\paragraph{The ``Watch vs.\ React Late'' Dilemma (Testing a Post-Hoc Zero-Scan Controller \texttt{A\_low}).}
+To test whether eliminating per-version $O(|\mathcal{P}|)$ membership scans removes the obstruction, we designed a post-hoc low-overhead causal controller \texttt{A\_low} (\texttt{AL}; explicitly constructed post hoc for the boundary question; exact equations in Appendix~\ref{app:controllers}) that performs \emph{zero} per-version membership scans or pre-keying: its only per-version operations are a cycle counter ($+1$) and ski-rental shrink test ($+1$), plus a doubling decision at rebuilds ($+2$). Auditing all 4 regimes on the Stage~2 seeds (\nolinkurl{explore_partA_R1.json}--\nolinkurl{R4.json}) alongside explicit reaction-delay counters reveals a sharp two-sided trap:
+\begin{itemize}[leftmargin=1.6em,itemsep=1pt]
+  \item \textbf{Watching (\texttt{A3}/\texttt{A4}):} At $\mu{=}0$, rebuilds drop close to static ($\Delta\mathrm{RB} = -0.35\text{k}$ to $+1.91\text{k}$), but per-version monitoring tax dominates ($\Delta\mathrm{PO} = +1.82\text{k}\text{--}+8.45\text{k}$ at $\mu{=}0$), while across the preregistered grid $\mu \in \{0, 5, 25\}$, growth-only-at-rebuild reaction delay spans \textbf{18.2--63.2 versions per run} (deficit areas up to \textbf{715.8 reserve-versions} on \texttt{R2} \texttt{A4} $\mu{=}0$).
+  \item \textbf{Not Watching (\texttt{A\_low}):} Across $\mu \in \{0, 5, 25\}$, monitoring tax collapses $7\text{--}16\times$ ($\Delta\mathrm{PO} = 139\text{--}565$, reaction delay $= 0$ by construction), and across the full 9-price sweep $\mu \in \{0,\dots,200\}$, \texttt{A\_low} becomes the strongest adaptive arm in 15/36 cells---yet reacting only at rebuilds causes severe rebuild churn ($\Delta\mathrm{RB} = +3.89\text{k}\text{--}+14.13\text{k}$ across $\mu \in \{0, 5, 25\}$; e.g., \texttt{R2} $\mu{=}25$: $27.3$ vs.\ $16.2$ static rebuilds), losing on the mean in \textbf{36/36} cells.
+\end{itemize}
+\emph{Mechanism summary:} To know when to resize, a causal controller must either pay to watch ($\Delta\mathrm{PO}$) or react late ($\Delta\mathrm{RB}$); on these workloads, both cost more than holding a calibrated static reserve.
+
+\subsection{Exploratory Holding-Price Sensitivity (\texorpdfstring{$\mu \in \{0,\dots,200\}$}{mu in {0..200}})}
+Table~\ref{tab:mu-sweep} reports a post-hoc holding-price sensitivity sweep across 9 discrete holding prices $\mu \in \{0, 1, 2, 5, 10,\allowbreak\, 25, 50, 100, 200\}$, re-computing $r^\star_{\mathrm{cal}}(\mu)$ from Stage~1b calibration receipts and re-pricing \texttt{A3}, \texttt{A4}, and \texttt{A\_low} natively at every $\mu$ on the Stage~2 seeds. Across all \textbf{36/36 ($R, \mu$) cells}, no causal arm beats $r^\star_{\mathrm{cal}}(\mu)$ on the mean. The relative penalty shrinks smoothly as holding becomes expensive---from $-39.9\%\text{--}-75.2\%$ at $\mu{=}0$ down to $-0.1\%\text{--}-5.9\%$ at $\mu{=}200$---not because adaptation begins exploiting regime shifts, but because $r^\star_{\mathrm{cal}}$ collapses to $0\text{--}2$ leaving almost no reserve left to manage (in \texttt{R1} at $\mu{=}200$, \texttt{A3} effectively ties $r^\star{=}1$ at $-0.1\%$, winning 9/16 seeds).
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Exploratory Post-Hoc Holding-Price Sensitivity (9 Discrete Prices $\mu \in \{0,\dots,200\}$, Native Re-Pricing Including \texttt{A\_low}).} Descriptive means on Stage~2 seeds against Stage~1b $r^\star_{\mathrm{cal}}(\mu)$ (non-gating). Best adaptive arm (and gain \% of $L^\star$) shown per cell; static wins 36/36 means.}
+\label{tab:mu-sweep}
+\scriptsize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+\textbf{$R$} & \textbf{$\mu{=}0$} & \textbf{$\mu{=}1$} & \textbf{$\mu{=}2$} & \textbf{$\mu{=}5$} & \textbf{$\mu{=}10$} & \textbf{$\mu{=}25$} & \textbf{$\mu{=}50$} & \textbf{$\mu{=}100$} & \textbf{$\mu{=}200$} \\
+\midrule
+\texttt{R1} & \texttt{A4} ($-75.2\%$) & \texttt{A4} ($-57.9\%$) & \texttt{A4} ($-47.2\%$) & \texttt{A2} ($-30.4\%$) & \texttt{A2} ($-15.6\%$) & \texttt{A1} ($-5.2\%$) & \texttt{A1} ($-3.8\%$) & \texttt{AL} ($-1.2\%$) & \texttt{A3} ($-0.1\%$) \\
+\rowcolor{RowShade}
+\texttt{R2} & \texttt{AL} ($-53.5\%$) & \texttt{AL} ($-54.3\%$) & \texttt{A2} ($-42.9\%$) & \texttt{A2} ($-23.2\%$) & \texttt{A2} ($-13.2\%$) & \texttt{A1} ($-5.6\%$) & \texttt{A1} ($-2.8\%$) & \texttt{A3} ($-2.6\%$) & \texttt{A3} ($-1.4\%$) \\
+\texttt{R3} & \texttt{AL} ($-68.8\%$) & \texttt{AL} ($-52.6\%$) & \texttt{AL} ($-41.6\%$) & \texttt{AL} ($-30.5\%$) & \texttt{A2} ($-16.6\%$) & \texttt{A2} ($-9.5\%$) & \texttt{A1} ($-5.6\%$) & \texttt{A1} ($-6.6\%$) & \texttt{A3} ($-5.9\%$) \\
+\rowcolor{RowShade}
+\texttt{R4} & \texttt{AL} ($-39.9\%$) & \texttt{AL} ($-28.7\%$) & \texttt{AL} ($-22.6\%$) & \texttt{AL} ($-16.7\%$) & \texttt{AL} ($-11.2\%$) & \texttt{AL} ($-8.7\%$) & \texttt{AL} ($-6.5\%$) & \texttt{AL} ($-3.7\%$) & \texttt{A4} ($-2.9\%$) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Constructed Regime-Shift Break-Even Map and Positive Counterexample (Post Hoc)}
+To delineate where the negative law ends, we evaluated a \textbf{constructed post-hoc} 27-cell regime-shift map (\nolinkurl{explore_partB_m1/3/6_short/long.json}; 6 seeds per cell, descriptive means only, no statistical inference; priced arms parameterized with \texttt{R2}'s frozen Stage~1b constants) alternating \texttt{CALM} phases with synthetic \texttt{STORM}$_m$ phases that delete the top-$m$ eligible rows per version ($m \in \{1, 3, 6\}$) for phase length $\tau_p \in \{32, 128, 512\}$ ($T = \min(4 \tau_p, 1024)$, giving 4 alternating phases at $\tau_p \in \{32, 128\}$ and a 2-phase cap at $\tau_p{=}512$) across $\mu \in \{5, 25, 100\}$. To remain conservative for adaptation, every adaptive arm is compared against the \textbf{hindsight-best static reserve} $\arg\min_{r \in 0..30} \overline{L}_\mu(r)$ selected on the same 6 seeds.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig6_exploratory_breakeven_map.pdf}
+  \caption{\textbf{Exploratory Post-Hoc Break-Even Map (Constructed Synthetic Storms, 6 Seeds/Cell, Non-Gating).} Percent gain of the best causal adaptive arm over the hindsight-best static reserve across storm depth $m \in \{1, 3, 6\}$, phase length $\tau_p \in \{32, 128, 512\}$ ($T{=}\min(4\tau_p, 1024)$), and holding price $\mu \in \{5, 25, 100\}$. Dashed vertical lines flag the phase-count cap at $\tau_p{=}512$ (2 phases vs.\ 4 phases at $\tau_p \in \{32, 128\}$); bold entries mark unanimous 6/6-seed wins.}
+  \label{fig:breakeven}
+\end{figure}
+
+Figure~\ref{fig:breakeven} and Table~\ref{tab:partB} (showing all 27 cells without omission) establish both sides of the boundary cleanly:
+\begin{enumerate}[leftmargin=1.6em,itemsep=1pt]
+  \item \textbf{Consistency with Stage 2 Obstruction ($m{=}1$):} At $m{=}1$, adaptation loses by $-1.2\%$ to $-25.6\%$ (0/6 seeds) across every $\mu \in \{5, 25\}$ cell and at $\tau_p{=}512$ ($\mu{=}100$: $-2.2\%$), with only noise ties ($+0.3\text{--}0.4\%$, 2--3/6 seeds) at $\tau_p \in \{32,128\}, \mu{=}100$. Stage~2 shifts are either \emph{shallow} (one forced top-1 deletion per storm version in \texttt{R1--R3}) or \emph{brief} (single-version shocks every 64 versions in \texttt{R4}), placing all four confirmatory regimes squarely inside the obstruction region.
+  \item \textbf{Constructive Positive Boundary Witnesses ($m \ge 3$) and Phase-Count Confound:} Adaptation beats every static reserve unanimously (6/6 seeds) in \textbf{9 of 18} $m \ge 3$ cells---modest proof-of-concept boundary witnesses (\textbf{$+1.4\%$ to $+7.5\%$}, not yet demonstrating large practical ROI on $n{=}6$ synthetic seeds)---when shifts are \emph{deep} ($m \ge 3$ top deletions/version), \emph{priced}, and at \emph{intermediate persistence}. Persistence is \textbf{not monotone} on this grid: $\tau_p{=}128$ is the sweet spot (5 of the 9 unanimous wins; $\mu \ge 25$ at $m{=}3$ and $\mu \ge 5$ at $m{=}6$), whereas at $\tau_p{=}512$ adaptation loses at $\mu{=}5$ for every $m$ ($-7.7\%$ to $-18.8\%$) and at $(m{=}3, \mu{=}25)$ ($-2.2\%$), winning 6/6 only at $\mu{=}100$ (plus $+0.7\%$, 5/6 at $m{=}6, \mu{=}25$). Note an explicit design confound: because $T = \min(4\tau_p, 1024)$, $\tau_p{=}512$ runs only \emph{2 phases} (1 calm + 1 storm) rather than 4, simultaneously altering phase length, transition count, and cold-start amortization. These boundary exceptions---including $(m{=}6, \tau_p{=}32, \mu{=}100)$ where static $r^\star{=}0$ already wins ($-1.4\%$)---are consistent with the accounting identity~\eqref{eq:breakeven}.
+  \item \textbf{Top-Ranked Arm vs.\ Per-Arm Unanimous Wins:} Distinguishing the \emph{single top-ranked arm} per cell from \emph{per-arm unanimous 6/6 wins} over hindsight-best static across the 18 $m \ge 3$ cells reveals an important nuance:
+  \begin{itemize}[leftmargin=1.4em,itemsep=1pt]
+    \item \emph{Top-ranked arm among the 9 unanimous-win cells:} post-hoc \texttt{A\_low} leads \textbf{5} cells ($+2.2\%$ to $+6.8\%$), preregistered \texttt{A1} (used here outside its confirmatory role) leads \textbf{3} cells ($+4.8\%$ to $+7.5\%$), \texttt{A3} leads \textbf{1} cell ($+1.4\%$ at $m{=}3, \tau_p{=}512, \mu{=}100$), and \texttt{A4}/\texttt{A2} lead \textbf{0}.
+    \item \emph{Unanimous 6/6 wins against hindsight-best static (out of 18 $m \ge 3$ cells):} \textbf{\texttt{A3} wins 7/18}, tying \textbf{\texttt{A\_low} (7/18)}, ahead of \texttt{A1} (3/18), \texttt{A4} (1/18: $+3.07\%$ at $m{=}3, \tau_p{=}128, \mu{=}100$), and \texttt{A2} (0/18). Thus \texttt{A3} is rarely the single best arm, yet wins unanimously as often as \texttt{A\_low}, trailing the best arm by just \textbf{$0.04\text{--}0.92\%$ of $L_{\mathrm{static}}$} in the 6 cells where it is not itself best (own gains $+1.45\%$ to $+5.92\%$) despite paying higher \texttt{policy\_ops}.
+  \end{itemize}
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Complete 27-Cell Exploratory Post-Hoc Break-Even Table (Constructed Alternating Storms, 6 Seeds/Cell, vs.\ Hindsight-Best Static).} Non-gating, descriptive only, no formal inference; Stage~2 confirmatory verdict unchanged. All 27 ($m, \tau_p, \mu$) cells are reported; bold entries mark the 9 unanimous 6/6 winning cells.}
+\label{tab:partB}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\begin{tabular}{@{}ccrccrrc|rccrrc|rccrrc@{}}
+\toprule
+ & & \multicolumn{6}{c|}{\textbf{$\mu = 5$}} & \multicolumn{6}{c|}{\textbf{$\mu = 25$}} & \multicolumn{6}{c}{\textbf{$\mu = 100$}} \\
+\cmidrule(lr){3-8}\cmidrule(lr){9-14}\cmidrule(lr){15-20}
+\textbf{$m$} & \textbf{$\tau_p$ ($T$)} & $r^\star_{\mathrm{hs}}$ & Arm & Gain\% & W & \multicolumn{2}{c|}{$L_{\mathrm{st}}$} & $r^\star_{\mathrm{hs}}$ & Arm & Gain\% & W & \multicolumn{2}{c|}{$L_{\mathrm{st}}$} & $r^\star_{\mathrm{hs}}$ & Arm & Gain\% & W & \multicolumn{2}{c}{$L_{\mathrm{st}}$} \\
+\midrule
+1 & 32 (128)   & 9  & \texttt{A2} & $-$25.6 & 0 & \multicolumn{2}{r|}{16.3k}  & 4 & \texttt{A1} & $-$4.1 & 0 & \multicolumn{2}{r|}{38.3k}  & 2 & \texttt{AL} & $+$0.4 & 2 & \multicolumn{2}{r}{101.7k} \\
+1 & 128 (512)  & 8  & \texttt{AL} & $-$16.2 & 0 & \multicolumn{2}{r|}{59.2k}  & 3 & \texttt{A1} & $-$1.2 & 0 & \multicolumn{2}{r|}{142.9k} & 1 & \texttt{A3} & $+$0.3 & 3 & \multicolumn{2}{r}{383.8k} \\
+1 & 512 (1024) & 7  & \texttt{AL} & $-$18.8 & 0 & \multicolumn{2}{r|}{100.7k} & 3 & \texttt{A1} & $-$6.1 & 0 & \multicolumn{2}{r|}{254.2k} & 1 & \texttt{A3} & $-$2.2 & 0 & \multicolumn{2}{r}{722.3k} \\
+\rowcolor{RowShade}
+3 & 32 (128)   & 16 & \texttt{A1} & $-$7.2  & 1 & \multicolumn{2}{r|}{22.7k}  & 6 & \texttt{A3} & $+$2.5 & 4 & \multicolumn{2}{r|}{52.2k}  & 3 & \textbf{\texttt{AL}} & \textbf{$+$6.8} & \textbf{6} & \multicolumn{2}{r}{124.7k} \\
+\rowcolor{RowShade}
+3 & 128 (512)  & 12 & \texttt{A1} & $-$1.0  & 2 & \multicolumn{2}{r|}{82.1k}  & 5 & \textbf{\texttt{A1}} & \textbf{$+$4.8} & \textbf{6} & \multicolumn{2}{r|}{183.7k} & 2 & \textbf{\texttt{AL}} & \textbf{$+$5.8} & \textbf{6} & \multicolumn{2}{r}{457.2k} \\
+\rowcolor{RowShade}
+3 & 512 (1024) & 9  & \texttt{A2} & $-$11.6 & 0 & \multicolumn{2}{r|}{123.3k} & 4 & \texttt{A1} & $-$2.2 & 0 & \multicolumn{2}{r|}{293.8k} & 2 & \textbf{\texttt{A3}} & \textbf{$+$1.4} & \textbf{6} & \multicolumn{2}{r}{795.6k} \\
+6 & 32 (128)   & 25 & \texttt{A1} & $+$1.5  & 4 & \multicolumn{2}{r|}{28.9k}  & 6 & \textbf{\texttt{AL}} & \textbf{$+$4.9} & \textbf{6} & \multicolumn{2}{r|}{64.5k}  & 0 & \texttt{AL} & $-$1.4 & 2 & \multicolumn{2}{r}{134.9k} \\
+6 & 128 (512)  & 15 & \textbf{\texttt{A1}} & \textbf{$+$7.5} & \textbf{6} & \multicolumn{2}{r|}{99.9k} & 6 & \textbf{\texttt{A1}} & \textbf{$+$5.6} & \textbf{6} & \multicolumn{2}{r|}{213.3k} & 0 & \textbf{\texttt{AL}} & \textbf{$+$4.3} & \textbf{6} & \multicolumn{2}{r}{496.9k} \\
+6 & 512 (1024) & 13 & \texttt{A2} & $-$7.7  & 0 & \multicolumn{2}{r|}{146.9k} & 6 & \texttt{A1} & $+$0.7 & 5 & \multicolumn{2}{r|}{334.9k} & 2 & \textbf{\texttt{AL}} & \textbf{$+$2.2} & \textbf{6} & \multicolumn{2}{r}{858.2k} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ============================================================================
+\section{Limitations, Untested Future Transfers, and Practitioner Guidance}
+\label{sec:limits}
+
+\begin{enumerate}[leftmargin=1.6em,itemsep=2pt]
+  \item \textbf{Cold-Start vs.\ Warm-Start Scope (Resolved Under Proxy in Stage~3):} Primary Stage~2 cold-started all adaptive arms at $r_0{=}0$ against pre-warmed static $r^\star_{\mathrm{cal}}$. Follow-on Stage~3 directly tested warm-started controllers initialized at $r_0{=}r^\star_{\mathrm{cal}}$ (including zero-scan \texttt{ALW}) and confirmed 4/4 OBSTRUCTION (60/60 $\mathrm{UCB}_{95} < 0$), showing that cold start contributed to Stage~2's deficit magnitude (47/60 cells narrowed) but did not drive the obstruction.
+  \item \textbf{Deterministic Full-List Proxy vs.\ Hash-Indexed / Wall-Clock Silicon:} Every cost is measured under the frozen full-list proxy ($D{=}4$ per dot), which charges $O(|\mathcal{P}|)$ per version for both $\mathrm{cand}$ and adaptive membership scans. In a C++/Rust hash-table or bitset implementation, membership checks cost $O(1)$ per touched key, and physical latency depends on cache lines, SIMD width, allocator fragmentation, and branch prediction. Wall-clock validation remains open.
+  \item \textbf{Synthetic Scale and Finite-Sample Scope ($4\times$ Scaling Tested in Stage~4; Production Scale Open):} Generators operate at $N_0 \in \{256, 1024\}$, $k{=}5$, $R_{\max} \in \{30, 127\}$, and $n{=}16$ seeds per regime per stage; all $p$-values and UCBs are nominal. Stage~4 ruled out $4\times$ bank scaling ($N_0{=}1024$, unclipped $R_{\max}{=}127$) as a reversal mechanism under this proxy (in fact worsening 40/60 relative deficits because mis-timed shrinks incur $4\times$ rebuild penalties). Whether extreme production scales ($N \ge 10^5\text{--}10^7$) with real skewed score distributions shift the empirical break-even point remains untested.
+  \item \textbf{Scope of Tested Controllers and Untested Baselines:} The confirmatory obstruction applies strictly to the tested ladder (\texttt{A0--A4}), cost law, and generators. Prior self-tuning rules such as Yi et al.'s adaptive $k_{\max}$ algorithm~\cite{yi2003topk}, periodic/amortized recalibration (re-estimating $r$ only every $W$ versions or only at rebuild boundaries), learning-augmented ski-rental controllers, and non-causal oracle controllers lie outside the preregistered Stage~2 ladder.
+  \item \textbf{Untested Future Transfers (Explicitly Hypothetical):} Although a structurally similar proactive-capacity-versus-rebuild trade-off appears in LLM KV-cache eviction/sizing, database materialized-index maintenance, cloud autoscaling, and memory-pool allocation, \emph{none of those domains were measured here}; any transfer requires independent domain-specific preregistered validation.
+\end{enumerate}
+
+\paragraph{Practitioner Takeaway.}
+Before deploying online adaptive buffering logic---whether cold-started or warm-started---for exact incremental top-$k$ maintenance at moderate scale, calibrate a static reserve $r^\star_{\mathrm{cal}}$ on a small representative workload slice and benchmark any proposed adaptive controller under honest full-cost accounting (billing its own monitoring and state updates) against $r^\star_{\mathrm{cal}}$ on disjoint test traces. Unless regime shifts are simultaneously deep, persistent across multiple phases, and high-holding-price enough to overcome monitoring and churn penalties (Eq.~\eqref{eq:breakeven}), calibrating once and keeping a zero-overhead static reserve is simpler, exact, and strictly cheaper.
+
+% ============================================================================
+\section{Conclusion and Reproducibility}
+\label{sec:conclusion}
+
+Across three internally preregistered, outcome-blind confirmatory stages spanning 4 synthetic dynamic regimes, 3 holding prices, cold-started (\texttt{A0--A4}) and warm-started (\texttt{A1W--A4W}, \texttt{ALW}) causal adaptive policies, bank scales $N_0 \in \{256, 1024\}$ (unclipped $R_{\max} \in \{30, 127\}$), 192 fresh confirmatory seeds, 14,656 confirmatory runs, and \textbf{3,048,448 exactness-verified per-version answers (0 mismatches)}, causal adaptive reserve policies failed to beat a once-calibrated static reserve in all 180 comparisons---\textbf{OBSTRUCTION in 12/12 regime evaluations} with \textbf{0/180 Holm positive wins}, \textbf{180/180 negative mean gains}, \textbf{180/180 $\mathrm{UCB}_{95} < 0$}, and \textbf{179/180 $\mathrm{UCB}_{\mathrm{bonf15}} < 0$}. Neither warm-starting at $r_0{=}r^\star_{\mathrm{cal}}$ nor $4\times$ bank scaling reversed the obstruction under this proxy, while static calibration transferred cleanly across disjoint seeds ($\le 1.9\%$ in Stage~2, $\le 4.35\%$ in Stage~3, $\le 5.09\%$ in Stage~4b). Exact four-term accounting decomposition (whose integer/rational identities are machine-checked in Lean~4.37.0) showed that monitoring tax, rebuild inflation, and shrink/regrow churn defeat online adaptation even when controller overhead is removed, reversing only on post-hoc deep, priced, intermediate-persistence storms by modest margins ($+1.4\%$ to $+7.5\%$).
+
+\paragraph{Reproducibility Archive.}
+The companion package (\texttt{repro/}) bundles: (i)~\nolinkurl{repro/PREANALYSIS_SPEC.md} (frozen internal pre-analysis specification covering Stages~1b--4); (ii)~\nolinkurl{repro/src/sim_harness.py} (complete pure-Python runnable simulation harness with generators, certified boundary cache, exactness oracle, static/adaptive controllers \texttt{A0--A4} + \texttt{A\_low}, and unit fixtures); (iii)~all sanitized primary JSON receipts (Phase~1a, Stage~1b 13 shards + manifest, Stage~2 13 shards + verdict, Stage~3 4 shards + verdict, Stage~4a 19 calibration shards + manifest, Stage~4b 27 confirmatory shards + verdict---with \textbf{79/79} verified internal cross-file SHA-256 digests---and 10 post-hoc exploratory receipts); (iv)~the pure-core Lean~4.37.0 module (\nolinkurl{repro/lean/AdaptiveReserveBound.lean} + official Lean~4.37.0 \nolinkurl{lean_verify.log} and \nolinkurl{lean_verification_receipt.json}; run \texttt{lean repro/lean/AdaptiveReserveBound.lean} directly to re-check); (v)~the 100\% receipt-driven pure-vector figure generator (\nolinkurl{repro/scripts/generate_figures.py}, all 6 figures with 0 embedded raster images); and (vi)~a standard-library Python~3 verification suite (\texttt{python3 -IB} \nolinkurl{repro/verify_all.py}) that independently recomputes both calibration manifests (Stages~1b \& 4a) and all three confirmatory verdicts (Stages~2, 3 \& 4b; 1,800,000 total bootstrap resamples), verifies all 79/79 internal cross-file digests and \texttt{repro/SHA256SUMS}, runs live bit-exact end-to-end simulation checks from \nolinkurl{sim_harness.py}, and audits the Lean~4.37.0 module in $\sim 12\,\text{s}$.
+
+{\small
+\bibliographystyle{abbrvnat}
+\bibliography{references}
+}
+
+% ============================================================================
+\appendix
+\section{Code-Exact Controller Specifications (\texttt{A0}--\texttt{A4} and \texttt{A\_low})}
+\label{app:controllers}
+{\small
+
+All adaptive controllers share window width $W_{\mathrm{win}} = 8$, maximum reserve $R_{\max} = 30$, and cold-start initialization $r_0 = 0$ (initial prefix $\mathcal{P}_0$ of size $k$ at $t=0$). Complete runnable implementations appear in \nolinkurl{repro/src/sim_harness.py}.
+
+\paragraph{\texttt{A0}, \texttt{A1}, and \texttt{A2} (Window / Ring-Buffer Heuristic Family).}
+At each version $t$, after applying mutation log entries to $\mathcal{B}_t$ ($\mathrm{book} \mathrel{+}= |\text{log}|$) and pre-keying newly eligible touched items $\mathrm{elig}$ ($\mathrm{dots} \mathrel{+}= |\mathrm{elig}|$), compute net depletion $\delta_t = \mathrm{lost}_t - \mathrm{gained}_t$, where $\mathrm{lost}_t = |\{\kappa \in \mathcal{P} : \mathrm{id}(\kappa) \in \mathrm{touched}\}|$ and $\mathrm{gained}_t = |\{i \in \mathrm{elig} : \kappa(i) \le \beta\}|$. Let $S_t$ be the sum of the last $w = \min(8, t{+}1)$ values of $\delta$, and set
+\[
+  r_{\mathrm{tgt}} \;=\; \min\!\bigl(30,\; \max(2,\; \lceil 8 \cdot \max(0, S_t / w)\rceil)\bigr) \,.
+\]
+\texttt{A0} recomputes $S_t$ by scanning the window (billing $|\mathcal{P}| + |\mathrm{elig}| + w + 2$ \texttt{policy\_ops}); \texttt{A1} maintains $S_t$ in an $O(1)$ ring buffer (billing $|\mathcal{P}| + |\mathrm{elig}| + 5$ \texttt{policy\_ops}) with identical state transitions. When $r_{\mathrm{tgt}} < r$, \texttt{A0}/\texttt{A1} shrink immediately ($r \leftarrow r_{\mathrm{tgt}}$, truncating $\mathcal{P}$ to $k + r_{\mathrm{tgt}}$ and updating $\beta = \mathcal{P}[-1]$), whereas \texttt{A2} defers every resize (shrink or growth) to $r_{\mathrm{next}} \leftarrow r_{\mathrm{tgt}}$ applied only at the next lawful rebuild.
+
+\paragraph{\texttt{A3}($\mu$) (EOQ + Ski-Rental Priced Controller).}
+Given exact rational Stage~1b constants $(C_{\mathrm{reb}}, \hat{c}_{\mathrm{hold}})$ and holding price $\mu$, the rational $\lambda$-guard evaluates $\lambda_{\mathrm{eff}} = \hat{c}_{\mathrm{hold}} + \mu > 0$ first. If $\lambda_{\mathrm{eff}} \le 0$ (fallback mode), $r$ stays fixed at $30$ with no shrink; otherwise $r_{\max} = \operatorname{clamp}(\lfloor\sqrt{\lfloor 2 C_{\mathrm{reb}}/\lambda_{\mathrm{eff}}\rfloor}\rfloor - 1, 0, 30)$. Per version, \texttt{A3} computes $\delta_t$ and updates ring sum $S_t$ ($|\mathcal{P}| + |\mathrm{elig}| + 2$ ops), updates consecutive calm count $\tau_c \leftarrow (\tau_c + 1 \text{ if } \delta_t \le 0 \text{ else } 0)$ ($+1$ op) and rebuild-cycle counter $\tau_{\mathrm{cyc}} \leftarrow \tau_{\mathrm{cyc}} + 1$ ($+1$ op), then:
+\begin{enumerate}[leftmargin=1.6em,itemsep=1pt]
+  \item \emph{Ski-rental shrink ($+1$ op):} If $r > 0$ and $r \cdot \tau_c \cdot \lambda_{\mathrm{eff}} \ge C_{\mathrm{reb}}$, immediately shrink $r \leftarrow 0$, clear pending target/latch, reset $\tau_c \leftarrow 0$, and truncate $\mathcal{P}$ to $k$ items.
+  \item \emph{EOQ shadow request ($+1$ op):} With $\bar{\delta}_+ = \max(0, S_t)/w$, set $r_{\mathrm{shadow}} = 0$ if $\bar{\delta}_+ = 0$ and otherwise $r_{\mathrm{shadow}} = \operatorname{clamp}(\lfloor\sqrt{\lfloor 2 \bar{\delta}_+ C_{\mathrm{reb}}/\lambda_{\mathrm{eff}}\rfloor}\rfloor - 1,\allowbreak\, 0, r_{\max})$. If an onset-doubling latch is active, set $r_{\mathrm{next}} = \min(r_{\max}, \max(\mathrm{latch}, r_{\mathrm{shadow}}))$; else request $r_{\mathrm{next}} = r_{\mathrm{shadow}}$ whenever $r_{\mathrm{shadow}} > r$.
+  \item \emph{Rebuild \& onset doubling ($+2$ ops post-rebuild):} Before a rebuild, save $r_{\mathrm{pre}} = r$ (after any same-version shrink), apply $r_{\mathrm{next}}$ if set (consuming any latch), and rebuild $\mathcal{P}$. After any non-initial rebuild, if $\tau_{\mathrm{cyc}} \le 8$, compute $\mathrm{cand} = \min(r_{\max}, \max(r_{\mathrm{shadow}}, 2\max(1, r_{\mathrm{pre}})))$; if $\mathrm{cand} > r$, set $\mathrm{latch} \leftarrow \mathrm{cand}$ and $r_{\mathrm{next}} \leftarrow \mathrm{cand}$. Reset $\tau_{\mathrm{cyc}} \leftarrow 0$.
+\end{enumerate}
+
+\paragraph{\texttt{A4}($\mu$) (Score-Gap Prefix Shaping + Tie Completion).}
+Maintains all \texttt{A3}($\mu$) state plus an 8-element ring $R_c$ of recent rebuild cycle lengths (initialized to $[8]$). At every rebuild, \texttt{A4} extracts the ascending top $m = \min(k+31, |\text{eligible}|)$ keys $S$ with 1-indexed scores $\mathrm{sc}(j) = -S[j-1][0]$ ($+m$ ops). In priced mode with $r_0 = \min(k + r_{\mathrm{tgt}}, m) - k$ and mean cycle length $\bar{\tau}_{\mathrm{cyc}} = \mathrm{mean}(R_c)$ ($+1$ op), it evaluates exact rational prefix sums $P(0) = 0$ and
+\[
+  P(r) \;=\; \sum_{i=1}^{r} \left(\frac{C_{\mathrm{reb}}}{\bar{\tau}_{\mathrm{cyc}}\,(1 + \mathrm{gap}_i)} - \lambda_{\mathrm{eff}}\right), \qquad
+  \mathrm{gap}_i \;=\; \mathrm{sc}(k + i - 1) - \mathrm{sc}(k + i) \ge 0 \quad (i = 1, \dots, r_0),
+\]
+billing $3 r_0$ ops and picking the smallest maximizer $r_g = \arg\max_{0 \le r \le r_0} P(r)$. Setting $n = k + r_g$ and cap $= k + r_{\max}$ ($k + 30$ in fallback), if $n < m$ and $\mathrm{sc}(n) = \mathrm{sc}(n+1)$ ($+1$ op), \texttt{A4} scans right to the end $b$ of the equal-score tie cluster ($+1$ op/step): if $b \le \mathrm{cap}$, it \emph{extends} to $n_{\mathrm{final}} = b$; otherwise it scans left to the cluster start $a$ ($+1$ op/step) and \emph{cuts back} to $n_{\mathrm{final}} = a - 1$ if $a - 1 \ge k$, else invokes \texttt{forced\_split} ($n_{\mathrm{final}} = n$). Finally $\mathcal{P} \leftarrow S[:n_{\mathrm{final}}]$ and $r \leftarrow n_{\mathrm{final}} - k$.
+
+\paragraph{\texttt{A\_low}($\mu$) (Zero-Scan Controller: Post-Hoc Section~\ref{sec:exploratory} \& Warm-Started \texttt{ALW} in Section~\ref{sec:followon}).}
+Designed post hoc for the boundary question with zero per-version membership scans or pre-keying (incremental \texttt{touch()} bills its own dot products exactly like a static arm). Uses the same rational $\lambda$-guard ($r_{\max}$, fallback $r{=}30$) and maintains only applied $r$ and $\tau_{\mathrm{cyc}}$ (versions since last rebuild). Per version ($+2$ \texttt{policy\_ops}): increment $\tau_{\mathrm{cyc}} \leftarrow \tau_{\mathrm{cyc}} + 1$; if $r > 0$ and $r \cdot \tau_{\mathrm{cyc}} \cdot \lambda_{\mathrm{eff}} \ge C_{\mathrm{reb}}$, immediately shrink $r \leftarrow 0$ and truncate $\mathcal{P}$ to $k$. At any non-initial rebuild ($+2$ \texttt{policy\_ops}): if $\tau_{\mathrm{cyc}} \le 8$, double $r \leftarrow \min(r_{\max}, 2\max(1, r))$ and apply it directly during that rebuild's selection; then reset $\tau_{\mathrm{cyc}} \leftarrow 0$.
+
+}
+\end{document}
