@@ -18,6 +18,12 @@
   - `repro/verify_all.py` — Python 3 standard-library verification suite independently recomputing both calibration manifests (Stages 1b & 4a) and all three confirmatory verdicts (Stages 2, 3 & 4b; 1,800,000 bootstrap resamples), verifying all 79/79 internal cross-file digests and `repro/SHA256SUMS`, running live bit-exact end-to-end simulation checks from `repro/src/sim_harness.py`, and auditing the Lean 4.37.0 module in ~12 s.
 - `SHA256SUMS` — Full-package cryptographic SHA-256 manifest.
 
+## Additional Related Work and Scope
+
+- **Baikousi & Vassiliadis**, *Maintenance of Top-k Materialized Views*, Distributed and Parallel Databases 27(2), 2009 ([`doi:10.1007/s10619-009-7057-4`](https://doi.org/10.1007/s10619-009-7057-4)).
+- **Chesetti & Pandey**, *To Adapt or Not to Adapt, That Is the Ski Question*, Proc. ACM Manag. Data 4(3), 2026 ([`doi:10.1145/3802121`](https://doi.org/10.1145/3802121)): ski-rental analysis of the cost of adaptivity in adaptive filters; a related adapt-or-not result for a different data structure.
+- **Scope:** The obstruction applies strictly to the tested controllers (the five-rung ladder `A0–A4` plus `A_low`), cost law, and generators. Yi et al.'s adaptive `kmax` rule was not tested, nor were learning-augmented or non-causal controllers.
+
 ## Quick Verification
 
 ```bash
